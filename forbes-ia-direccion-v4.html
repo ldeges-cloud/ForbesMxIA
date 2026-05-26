@@ -1,0 +1,2396 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Forbes Región · Portafolio IA · Dirección 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --black:#0A0A0A;
+  --black-2:#111110;
+  --black-3:#161614;
+  --border:#1E1E1E;
+  --border-2:#252523;
+  --white:#FAFAF8;
+  --red:#EE1E23;
+  --red-dim:#A81518;
+  --red-glow:rgba(238,30,35,.35);
+  --gray-300:#D8D6CE;
+  --gray-400:#BDBBB3;
+  --gray-500:#8B8980;
+  --gray-600:#6B6960;
+  --gray-700:#3A3A38;
+  --green:#1A6B3C;
+  --green-light:#4CAF7D;
+  --gold:#C9A84C;
+  --gold-dim:#8B6E2A;
+  --blue:#3B82F6;
+}
+html,body{min-height:100vh;background:var(--black);color:var(--white);font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased;scroll-behavior:smooth}
+body::before{content:'';position:fixed;inset:0;background:radial-gradient(ellipse at top,rgba(238,30,35,.04),transparent 60%);pointer-events:none;z-index:0}
+
+/* HEADER */
+.header{border-bottom:1px solid var(--border);padding:0 48px;display:flex;align-items:center;height:72px;gap:24px;position:sticky;top:0;background:rgba(10,10,10,.96);backdrop-filter:blur(14px);z-index:100}
+.logo{font-family:Georgia,serif;font-size:26px;font-weight:700;color:var(--red);letter-spacing:1px}
+.logo span{font-size:10px;font-weight:400;vertical-align:super;letter-spacing:2px;margin-left:4px;color:#666}
+.hd{width:1px;height:30px;background:#2A2A2A}
+.hl{font-size:11px;font-weight:500;letter-spacing:2.5px;text-transform:uppercase;color:var(--gray-600)}
+.hb{margin-left:auto;display:flex;align-items:center;gap:8px;font-size:11px;color:var(--gray-600);letter-spacing:1.5px;text-transform:uppercase}
+.bdot{width:6px;height:6px;border-radius:50%;background:var(--red);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+
+/* CONTAINER */
+.wrap{max-width:1240px;margin:0 auto;padding:64px 48px 100px;position:relative;z-index:1}
+
+/* HERO */
+.hero{margin-bottom:72px;position:relative}
+.eyebrow{font-size:11px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--red);margin-bottom:24px;display:flex;align-items:center;gap:14px}
+.eyebrow::before{content:'';width:32px;height:1px;background:var(--red)}
+.h1{font-family:'Playfair Display',serif;font-size:clamp(48px,6vw,76px);font-weight:700;line-height:1.05;letter-spacing:-1.5px;margin-bottom:24px;max-width:920px}
+.h1 em{font-style:italic;color:var(--red);font-weight:400}
+.lede{font-size:18px;line-height:1.6;color:var(--gray-400);max-width:720px;margin-bottom:40px;font-weight:300}
+.lede strong{color:var(--white);font-weight:500}
+.hero-meta{display:flex;gap:32px;padding-top:32px;border-top:1px solid var(--border);flex-wrap:wrap}
+.hmeta{display:flex;flex-direction:column;gap:4px}
+.hmeta-l{font-size:10px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--gray-600)}
+.hmeta-v{font-family:'Playfair Display',serif;font-size:22px;color:var(--white)}
+
+/* KPI ROW */
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:72px}
+.kpi{background:var(--black-2);border:1px solid var(--border);border-radius:14px;padding:24px;position:relative;overflow:hidden;transition:border-color .2s;cursor:pointer}
+.kpi:hover{border-color:var(--gray-700)}
+.kpi.clickable:hover{border-color:var(--red-dim)}
+.kpi-l{font-size:10px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--gray-600);margin-bottom:16px;display:flex;align-items:center;justify-content:space-between}
+.kpi-v{font-family:'Playfair Display',serif;font-size:44px;font-weight:700;line-height:1;color:var(--white);margin-bottom:8px}
+.kpi-v.red{color:var(--red)}
+.kpi-s{font-size:12px;color:var(--gray-500)}
+.kpi::after{content:'';position:absolute;top:0;right:0;width:60px;height:60px;background:radial-gradient(circle,rgba(238,30,35,.06),transparent 70%);pointer-events:none}
+.calc-icon{font-size:11px;color:var(--gray-600);opacity:.6}
+.kpi.clickable:hover .calc-icon{color:var(--red);opacity:1}
+
+/* SECTION */
+.section{margin-bottom:72px}
+.sh{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:32px;padding-bottom:18px;border-bottom:1px solid var(--border);flex-wrap:wrap;gap:16px}
+.sh-l{display:flex;align-items:baseline;gap:16px}
+.sh-num{font-family:'Playfair Display',serif;font-size:14px;color:var(--red);font-style:italic}
+.sh-t{font-family:'Playfair Display',serif;font-size:32px;font-weight:700;letter-spacing:-.5px}
+.sh-s{font-size:13px;color:var(--gray-500);max-width:380px;text-align:right}
+
+/* DISCLAIMER */
+.disclaimer{background:rgba(201,168,76,.05);border:1px solid rgba(201,168,76,.2);border-radius:10px;padding:14px 18px;margin-bottom:28px;display:flex;align-items:flex-start;gap:12px;font-size:12px;color:var(--gray-400);line-height:1.55}
+.disclaimer-i{flex-shrink:0;font-size:14px;line-height:1}
+.disclaimer strong{color:var(--gold);font-weight:600}
+
+/* FILTERS */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.fbtn{padding:8px 16px;background:transparent;border:1px solid var(--border-2);border-radius:100px;font-family:'DM Sans',sans-serif;font-size:12px;font-weight:500;color:var(--gray-500);cursor:pointer;transition:all .15s;letter-spacing:.5px}
+.fbtn:hover{border-color:var(--gray-700);color:var(--gray-300)}
+.fbtn.on{background:var(--red);color:var(--white);border-color:var(--red);font-weight:600}
+.fbtn .count{opacity:.6;margin-left:6px;font-size:11px}
+
+/* CARDS GRID */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.card{background:var(--black-2);border:1px solid var(--border);border-radius:16px;overflow:hidden;transition:all .25s;position:relative;display:flex;flex-direction:column;scroll-margin-top:100px}
+.card.hidden{display:none}
+.card:hover{border-color:var(--gray-700);transform:translateY(-2px);box-shadow:0 12px 32px rgba(0,0,0,.4)}
+.card.featured{border-color:var(--red-dim);background:linear-gradient(180deg,rgba(238,30,35,.04),transparent 30%)}
+.card.featured:hover{border-color:var(--red)}
+.card.flash{animation:flash 1.2s ease}
+@keyframes flash{0%{box-shadow:0 0 0 0 rgba(238,30,35,.6)}100%{box-shadow:0 0 0 16px rgba(238,30,35,0)}}
+
+.card-h{padding:22px 24px 18px;border-bottom:1px solid var(--border);display:flex;align-items:flex-start;gap:14px}
+.card-ico{width:38px;height:38px;border-radius:10px;background:var(--black-3);border:1px solid var(--border-2);display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0}
+.card-h-r{flex:1;min-width:0}
+.card-t{font-family:'Playfair Display',serif;font-size:20px;font-weight:700;line-height:1.2;margin-bottom:6px;color:var(--white)}
+.card-cat{font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--gray-600)}
+.status{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:100px;font-size:10px;font-weight:600;letter-spacing:1px;text-transform:uppercase;flex-shrink:0;border:1px solid;white-space:nowrap}
+.s-prod{background:rgba(76,175,125,.08);border-color:rgba(76,175,125,.3);color:var(--green-light)}
+.s-dev{background:rgba(201,168,76,.08);border-color:rgba(201,168,76,.35);color:var(--gold)}
+.s-pipe{background:rgba(107,105,96,.1);border-color:var(--gray-700);color:var(--gray-400)}
+.status::before{content:'';width:5px;height:5px;border-radius:50%;background:currentColor}
+
+/* SEMAFORO DE USO */
+.usage-row{padding:12px 24px;background:var(--black-3);border-bottom:1px solid var(--border);display:flex;align-items:center;gap:10px}
+.usage-l{font-size:9px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;color:var(--gray-600);margin-right:auto}
+.usage-tag{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:6px;font-size:10px;font-weight:600;letter-spacing:.5px;border:1px solid}
+.u-used{background:rgba(76,175,125,.08);border-color:rgba(76,175,125,.35);color:var(--green-light)}
+.u-ready{background:rgba(201,168,76,.08);border-color:rgba(201,168,76,.35);color:var(--gold)}
+.u-notused{background:rgba(232,87,87,.06);border-color:rgba(232,87,87,.3);color:#E85757}
+.usage-dot{width:6px;height:6px;border-radius:50%;background:currentColor}
+
+.card-b{padding:20px 24px;flex:1;display:flex;flex-direction:column;gap:14px}
+.card-d{font-size:13px;line-height:1.6;color:var(--gray-400)}
+.card-section{display:flex;flex-direction:column;gap:6px}
+.cs-l{font-size:9px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;color:var(--gray-600)}
+.cs-v{font-size:12px;line-height:1.55;color:var(--gray-300)}
+
+.agents-row{display:flex;flex-wrap:wrap;gap:5px}
+.agent-pill{font-size:10px;font-weight:500;padding:3px 9px;border-radius:100px;border:1px solid var(--border-2);color:var(--gray-400);background:var(--black-3)}
+.agent-pill.red{border-color:var(--red-dim);color:var(--red);background:rgba(238,30,35,.06)}
+
+.coverage{display:flex;gap:4px;flex-wrap:wrap;margin-top:4px}
+.cov{font-size:9px;font-weight:600;padding:2px 7px;border-radius:4px;background:var(--black-3);border:1px solid var(--border-2);color:var(--gray-400);letter-spacing:.5px}
+.cov.used{background:rgba(76,175,125,.12);border-color:rgba(76,175,125,.4);color:var(--green-light)}
+.cov.available{background:var(--black-3);border-color:var(--border-2);color:var(--gray-500)}
+
+.metrics{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);border:1px solid var(--border);border-radius:10px;overflow:hidden;margin-top:auto}
+.metric{padding:14px 16px;background:var(--black-2);position:relative;cursor:pointer;transition:background .15s}
+.metric.clickable:hover{background:var(--black-3)}
+.metric.clickable::after{content:'⊕';position:absolute;top:8px;right:10px;font-size:11px;color:var(--gray-600);transition:color .15s}
+.metric.clickable:hover::after{color:var(--red)}
+.m-l{font-size:9px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--gray-600);margin-bottom:4px}
+.m-v{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:var(--white);line-height:1}
+.m-v.green{color:var(--green-light)}
+.m-v.red{color:var(--red)}
+.m-v.gold{color:var(--gold)}
+.m-s{font-size:10px;color:var(--gray-500);margin-top:3px}
+
+/* WORKFLOW MINI EN CARD */
+.workflow-mini{background:var(--black-3);border:1px solid var(--border-2);border-radius:10px;padding:14px;margin-top:4px;cursor:pointer;transition:all .15s;position:relative}
+.workflow-mini:hover{border-color:var(--red-dim);background:#1A1A18}
+.wf-mini-l{font-size:9px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;color:var(--gray-600);margin-bottom:10px;display:flex;align-items:center;justify-content:space-between}
+.wf-mini-expand{color:var(--red);font-size:9px;letter-spacing:1px;opacity:.7;transition:opacity .15s}
+.workflow-mini:hover .wf-mini-expand{opacity:1}
+.wf-flow{display:flex;align-items:center;gap:4px;overflow-x:auto;padding-bottom:2px}
+.wf-flow::-webkit-scrollbar{height:2px}
+.wf-flow::-webkit-scrollbar-thumb{background:#2A2A28;border-radius:2px}
+.wf-node{flex-shrink:0;display:flex;flex-direction:column;align-items:center;gap:4px;min-width:54px;max-width:72px;text-align:center}
+.wf-node-ico{width:30px;height:30px;border-radius:8px;background:var(--black-2);border:1px solid var(--border-2);display:flex;align-items:center;justify-content:center;font-size:14px}
+.wf-node-ico.start{background:rgba(76,175,125,.1);border-color:rgba(76,175,125,.4);color:var(--green-light)}
+.wf-node-ico.agent{background:rgba(238,30,35,.1);border-color:var(--red-dim);color:var(--red)}
+.wf-node-ico.end{background:rgba(201,168,76,.1);border-color:rgba(201,168,76,.4);color:var(--gold)}
+.wf-node-ico.process{background:var(--black-2);border-color:var(--border-2)}
+.wf-node-l{font-size:8px;font-weight:600;color:var(--gray-400);line-height:1.2;letter-spacing:.3px}
+.wf-arrow{flex-shrink:0;color:var(--gray-700);font-size:10px;padding-top:8px}
+
+/* WORKFLOW EN MODAL (grande) */
+.wf-big{padding:20px 0}
+.wf-big-flow{display:flex;align-items:flex-start;justify-content:flex-start;gap:6px;flex-wrap:wrap;padding:24px;background:var(--black-3);border:1px solid var(--border-2);border-radius:12px;margin-bottom:20px;overflow-x:auto}
+.wf-big-node{flex-shrink:0;display:flex;flex-direction:column;align-items:center;gap:8px;min-width:90px;max-width:120px;text-align:center;padding:4px}
+.wf-big-node-ico{width:48px;height:48px;border-radius:12px;background:var(--black-2);border:1px solid var(--border-2);display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0}
+.wf-big-node-ico.start{background:rgba(76,175,125,.1);border-color:rgba(76,175,125,.5);color:var(--green-light)}
+.wf-big-node-ico.agent{background:rgba(238,30,35,.1);border-color:var(--red-dim);color:var(--red)}
+.wf-big-node-ico.end{background:rgba(201,168,76,.1);border-color:rgba(201,168,76,.5);color:var(--gold)}
+.wf-big-node-ico.human{background:rgba(59,130,246,.1);border-color:rgba(59,130,246,.5);color:var(--blue)}
+.wf-big-node-ico.process{background:var(--black-2);border-color:var(--border-2);color:var(--gray-300)}
+.wf-big-node-l{font-size:11px;font-weight:600;color:var(--white);line-height:1.3}
+.wf-big-node-s{font-size:9px;color:var(--gray-500);line-height:1.3;letter-spacing:.3px}
+.wf-big-arrow{flex-shrink:0;color:var(--gray-700);font-size:18px;padding-top:18px;font-weight:300}
+.wf-big-legend{display:flex;gap:18px;flex-wrap:wrap;font-size:11px;color:var(--gray-500);padding:14px;background:var(--black);border:1px solid var(--border);border-radius:8px}
+.wf-leg{display:flex;align-items:center;gap:6px}
+.wf-leg-d{width:12px;height:12px;border-radius:3px;border:1px solid}
+.wf-leg-d.start{background:rgba(76,175,125,.1);border-color:rgba(76,175,125,.5)}
+.wf-leg-d.agent{background:rgba(238,30,35,.1);border-color:var(--red-dim)}
+.wf-leg-d.human{background:rgba(59,130,246,.1);border-color:rgba(59,130,246,.5)}
+.wf-leg-d.end{background:rgba(201,168,76,.1);border-color:rgba(201,168,76,.5)}
+
+/* TAGS DE COMPLEJIDAD */
+.tag-complexity{display:inline-flex;align-items:center;gap:5px;padding:2px 8px;border-radius:4px;font-size:9px;font-weight:600;letter-spacing:.8px;text-transform:uppercase;border:1px solid}
+.tag-c-easy{background:rgba(76,175,125,.06);border-color:rgba(76,175,125,.25);color:var(--green-light)}
+.tag-c-med{background:rgba(201,168,76,.06);border-color:rgba(201,168,76,.3);color:var(--gold)}
+.tag-c-hard{background:rgba(232,87,87,.06);border-color:rgba(232,87,87,.3);color:#E85757}
+
+/* SECTION DIVIDER (entre portafolio actual y próxima ola) */
+.wave-divider{margin:80px 0 48px;text-align:center;position:relative}
+.wave-divider-line{position:absolute;top:50%;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--border) 20%,var(--border) 80%,transparent)}
+.wave-divider-tag{position:relative;display:inline-block;background:var(--black);padding:0 24px;font-size:10px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--red)}
+
+/* ACORDEONES POR CATEGORÍA */
+.cat-group{margin-bottom:14px;border:1px solid var(--border);border-radius:14px;overflow:hidden;background:var(--black-2);transition:border-color .2s}
+.cat-group:hover{border-color:var(--gray-700)}
+.cat-group.open{border-color:var(--red-dim)}
+.cat-head{padding:20px 28px;cursor:pointer;display:flex;align-items:center;gap:16px;user-select:none;transition:background .15s;background:var(--black-2)}
+.cat-head:hover{background:var(--black-3)}
+.cat-ico{width:42px;height:42px;border-radius:10px;background:var(--black-3);border:1px solid var(--border-2);display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0;transition:all .2s}
+.cat-group.open .cat-ico{background:rgba(238,30,35,.08);border-color:var(--red-dim);color:var(--red)}
+.cat-info{flex:1;min-width:0}
+.cat-t{font-family:'Playfair Display',serif;font-size:24px;font-weight:700;line-height:1.15;color:var(--white);margin-bottom:4px}
+.cat-s{font-size:12px;color:var(--gray-500);line-height:1.4}
+.cat-meta{display:flex;align-items:center;gap:18px;font-size:11px;color:var(--gray-500);letter-spacing:.5px;flex-shrink:0}
+.cat-meta-i{display:flex;align-items:center;gap:6px}
+.cat-meta-v{font-family:'Playfair Display',serif;font-size:18px;font-weight:700;color:var(--white);line-height:1}
+.cat-meta-l{font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--gray-600);margin-top:2px}
+.cat-meta-c{display:flex;flex-direction:column;align-items:flex-end;gap:1px}
+.cat-chev{width:28px;height:28px;border-radius:8px;background:var(--black-3);border:1px solid var(--border-2);display:flex;align-items:center;justify-content:center;font-size:14px;color:var(--gray-400);transition:all .25s;flex-shrink:0}
+.cat-group.open .cat-chev{transform:rotate(180deg);background:var(--red);border-color:var(--red);color:var(--white)}
+.cat-body{max-height:0;overflow:hidden;transition:max-height .4s cubic-bezier(.4,0,.2,1)}
+.cat-group.open .cat-body{max-height:20000px}
+.cat-body-inner{padding:8px 28px 28px;border-top:1px solid var(--border)}
+.cat-body-inner .grid{margin-top:24px}
+
+@media (max-width:980px){
+  .cat-head{padding:18px 20px;gap:12px}
+  .cat-meta{display:none}
+  .cat-t{font-size:18px}
+  .cat-body-inner{padding:8px 16px 20px}
+}
+
+/* MODAL */
+.modal-bg{position:fixed;inset:0;background:rgba(5,5,5,.85);backdrop-filter:blur(8px);z-index:1000;display:none;align-items:center;justify-content:center;padding:24px}
+.modal-bg.on{display:flex;animation:fadeIn .2s ease}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.modal{background:var(--black-2);border:1px solid var(--red-dim);border-radius:18px;max-width:820px;width:100%;max-height:88vh;overflow-y:auto;position:relative;animation:slideUp .3s ease}
+@keyframes slideUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.modal-h{padding:24px 28px;border-bottom:1px solid var(--border);display:flex;align-items:flex-start;gap:14px;position:sticky;top:0;background:var(--black-2);z-index:2;border-radius:18px 18px 0 0}
+.modal-tag{font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--red);margin-bottom:6px}
+.modal-t{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;line-height:1.25}
+.modal-close{margin-left:auto;width:32px;height:32px;border-radius:8px;background:var(--black-3);border:1px solid var(--border-2);color:var(--gray-400);font-size:18px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .15s;flex-shrink:0}
+.modal-close:hover{background:var(--red);border-color:var(--red);color:var(--white)}
+.modal-b{padding:24px 28px}
+.calc-step{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--border)}
+.calc-step:last-of-type{border-bottom:none}
+.calc-step-n{flex-shrink:0;width:24px;height:24px;border-radius:50%;background:var(--black-3);border:1px solid var(--border-2);font-size:11px;font-weight:700;color:var(--red);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-style:italic}
+.calc-step-c{flex:1}
+.calc-label{font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--gray-600);margin-bottom:4px}
+.calc-value{font-size:14px;color:var(--gray-300);line-height:1.5}
+.calc-value strong{color:var(--white);font-weight:600}
+.calc-value .num{font-family:'Playfair Display',serif;color:var(--red);font-weight:700}
+.calc-final{margin-top:20px;padding:18px;background:linear-gradient(135deg,rgba(238,30,35,.08),transparent);border:1px solid var(--red-dim);border-radius:10px}
+.cf-l{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--red);margin-bottom:8px}
+.cf-v{font-family:'Playfair Display',serif;font-size:32px;font-weight:700;color:var(--white);line-height:1;margin-bottom:6px}
+.cf-d{font-size:12px;color:var(--gray-500)}
+.assumptions{margin-top:16px;padding:14px;background:var(--black-3);border-radius:8px;font-size:11px;color:var(--gray-500);line-height:1.6}
+.assumptions strong{color:var(--gold);font-weight:600;display:block;margin-bottom:6px;font-size:10px;letter-spacing:1.2px;text-transform:uppercase}
+
+/* CHART */
+.chart-wrap{background:var(--black-2);border:1px solid var(--border);border-radius:16px;padding:32px;overflow:hidden}
+.chart-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:32px;flex-wrap:wrap;gap:12px}
+.chart-t{font-family:'Playfair Display',serif;font-size:22px;font-weight:700}
+.chart-leg{display:flex;gap:18px;font-size:11px;color:var(--gray-500)}
+.leg{display:flex;align-items:center;gap:6px}
+.leg-d{width:10px;height:10px;border-radius:2px}
+.leg-d.red{background:var(--red)}
+.leg-d.gold{background:var(--gold)}
+.leg-d.gray{background:var(--gray-700)}
+
+.bars{display:flex;flex-direction:column;gap:14px}
+.bar-row{display:grid;grid-template-columns:220px 1fr 110px;align-items:center;gap:16px;cursor:pointer;padding:6px 8px;margin:-6px -8px;border-radius:8px;transition:background .15s}
+.bar-row:hover{background:var(--black-3)}
+.bar-l{font-size:13px;color:var(--gray-300);font-weight:500;line-height:1.3}
+.bar-track{height:28px;background:var(--black-3);border-radius:6px;overflow:hidden;border:1px solid var(--border)}
+.bar-f{height:100%;border-radius:5px;display:flex;align-items:center;padding:0 10px;font-size:10px;font-weight:600;color:var(--white);transition:width 1s ease-out}
+.bar-f.red{background:linear-gradient(90deg,var(--red),var(--red-dim))}
+.bar-f.gold{background:linear-gradient(90deg,var(--gold),var(--gold-dim))}
+.bar-f.gray{background:linear-gradient(90deg,#4A4A48,#2A2A28)}
+.bar-v{font-family:'Playfair Display',serif;font-size:18px;font-weight:700;text-align:right;color:var(--white)}
+.bar-v.muted{color:var(--gray-500);font-size:14px}
+
+.chart-foot{margin-top:32px;padding-top:24px;border-top:1px solid var(--border);display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px}
+.cf-item{display:flex;flex-direction:column;gap:6px}
+.cf-l-s{font-size:10px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--gray-600)}
+.cf-v-s{font-family:'Playfair Display',serif;font-size:28px;font-weight:700;color:var(--white)}
+.cf-v-s.red{color:var(--red)}
+.cf-v-s.green{color:var(--green-light)}
+.cf-s-s{font-size:11px;color:var(--gray-500)}
+
+/* TIMELINE */
+.timeline{background:var(--black-2);border:1px solid var(--border);border-radius:16px;padding:32px;position:relative;overflow:hidden}
+.tl-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}
+.tl-col{padding:0 16px;position:relative}
+.tl-col:not(:last-child)::after{content:'';position:absolute;right:0;top:38px;bottom:0;width:1px;background:var(--border)}
+.tl-q{font-family:'Playfair Display',serif;font-size:18px;font-weight:700;margin-bottom:4px;color:var(--white)}
+.tl-q-s{font-size:10px;color:var(--gray-600);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:20px;padding-bottom:14px;border-bottom:1px solid var(--border)}
+.tl-items{display:flex;flex-direction:column;gap:10px}
+.tl-item{padding:10px 12px;background:var(--black-3);border:1px solid var(--border-2);border-radius:8px;font-size:12px;line-height:1.4;color:var(--gray-300);position:relative;border-left:2px solid var(--gray-700)}
+.tl-item.live{border-left-color:var(--green-light)}
+.tl-item.dev{border-left-color:var(--gold)}
+.tl-item.pipe{border-left-color:var(--red-dim)}
+.tl-item-t{font-weight:600;color:var(--white);font-size:12px;margin-bottom:2px}
+.tl-item-s{font-size:10px;color:var(--gray-600)}
+
+/* SUPPORT CALLOUT */
+.support{background:linear-gradient(135deg,rgba(238,30,35,.06),transparent 70%);border:1px solid var(--red-dim);border-radius:16px;padding:36px;display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;margin-bottom:72px}
+.support-ico{width:64px;height:64px;border-radius:14px;background:rgba(238,30,35,.1);border:1px solid var(--red-dim);display:flex;align-items:center;justify-content:center;font-size:30px;flex-shrink:0}
+.support-c{flex:1}
+.support-l{font-size:10px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--red);margin-bottom:8px}
+.support-t{font-family:'Playfair Display',serif;font-size:24px;font-weight:700;line-height:1.25;margin-bottom:10px}
+.support-t em{font-style:italic;color:var(--red);font-weight:400}
+.support-d{font-size:14px;line-height:1.6;color:var(--gray-300);max-width:780px}
+.support-d strong{color:var(--white);font-weight:500}
+
+/* NEXT STEPS */
+.next{background:linear-gradient(135deg,#111110 0%,#0D0D0C 100%);border:1px solid var(--border);border-radius:18px;padding:48px;position:relative;overflow:hidden}
+.next::before{content:'';position:absolute;top:-40%;right:-10%;width:60%;height:180%;background:radial-gradient(circle,rgba(238,30,35,.06),transparent 60%);pointer-events:none}
+.next-h{margin-bottom:36px;position:relative}
+.next-eyebrow{font-size:11px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--red);margin-bottom:14px;display:flex;align-items:center;gap:14px}
+.next-eyebrow::before{content:'';width:32px;height:1px;background:var(--red)}
+.next-t{font-family:'Playfair Display',serif;font-size:40px;font-weight:700;letter-spacing:-.5px;line-height:1.1;margin-bottom:14px;max-width:700px}
+.next-t em{font-style:italic;color:var(--red);font-weight:400}
+.next-s{font-size:15px;line-height:1.65;color:var(--gray-400);max-width:680px}
+
+.next-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;position:relative;margin-bottom:36px}
+.next-card{background:var(--black-3);border:1px solid var(--border-2);border-radius:12px;padding:24px;position:relative}
+.nc-num{font-family:'Playfair Display',serif;font-size:36px;font-weight:700;font-style:italic;color:var(--red);line-height:1;margin-bottom:14px;opacity:.5}
+.nc-t{font-family:'Playfair Display',serif;font-size:18px;font-weight:700;margin-bottom:10px;line-height:1.25}
+.nc-d{font-size:13px;line-height:1.55;color:var(--gray-400);margin-bottom:14px}
+.nc-list{display:flex;flex-direction:column;gap:8px}
+.nc-li{font-size:12px;color:var(--gray-300);padding-left:14px;position:relative;line-height:1.5}
+.nc-li::before{content:'→';position:absolute;left:0;color:var(--red);font-size:11px}
+
+.ask-box{background:var(--black);border:1px solid var(--red-dim);border-radius:14px;padding:32px;position:relative}
+.ask-l{font-size:10px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--red);margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.ask-l::before{content:'';width:24px;height:1px;background:var(--red)}
+.ask-t{font-family:'Playfair Display',serif;font-size:24px;font-weight:700;line-height:1.3;margin-bottom:20px}
+.ask-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ask-item{display:flex;flex-direction:column;gap:4px}
+.ask-q{font-size:11px;color:var(--gray-500);letter-spacing:.5px}
+.ask-a{font-size:14px;color:var(--white);font-weight:500}
+
+/* FOOTER */
+.foot{margin-top:80px;padding-top:32px;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+.foot-l{font-size:11px;color:var(--gray-600);letter-spacing:1.5px;text-transform:uppercase}
+.foot-r{font-size:11px;color:var(--gray-600);font-style:italic;font-family:'Playfair Display',serif}
+
+/* RESPONSIVE */
+@media (max-width:980px){
+  .header{padding:0 24px}
+  .wrap{padding:40px 24px 60px}
+  .kpis{grid-template-columns:repeat(2,1fr)}
+  .grid{grid-template-columns:1fr}
+  .tl-grid{grid-template-columns:1fr;gap:24px}
+  .tl-col:not(:last-child)::after{display:none}
+  .next-grid{grid-template-columns:1fr}
+  .ask-grid{grid-template-columns:1fr}
+  .chart-foot{grid-template-columns:1fr}
+  .bar-row{grid-template-columns:1fr;gap:6px}
+  .bar-l{font-size:12px}
+  .sh{flex-direction:column;align-items:flex-start}
+  .sh-s{text-align:left}
+  .next{padding:28px}
+  .next-t{font-size:28px}
+  .support{grid-template-columns:1fr;padding:28px;text-align:center}
+}
+
+/* PRINT */
+@media print{
+  body{background:white;color:black}
+  .card{break-inside:avoid;page-break-inside:avoid}
+  .header{position:static}
+  .modal-bg{display:none !important}
+}
+</style>
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">Forbes<span>REGIÓN</span></div>
+  <div class="hd"></div>
+  <div class="hl">Portafolio IA · Dirección 2026</div>
+  <div class="hb"><div class="bdot"></div>Documento confidencial</div>
+</header>
+
+<div class="wrap">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="eyebrow">Presentación a Dirección · Mayo 2026</div>
+    <h1 class="h1">El futuro editorial de Forbes Región ya está <em>en producción.</em></h1>
+    <p class="lede">
+      Veintiún proyectos de inteligencia artificial diseñados para acelerar el trabajo editorial, comercial y operativo de la región. <strong>Cuatro ya están en producción</strong>, dos en desarrollo activo, y quince esperando definición. Este documento busca tres cosas: <strong>mostrar lo construido, alinear prioridades sobre lo que viene y proponer cómo escalamos este cambio en toda la región.</strong>
+    </p>
+    <div class="hero-meta">
+      <div class="hmeta">
+        <div class="hmeta-l">Autor</div>
+        <div class="hmeta-v">Lucas Deges</div>
+      </div>
+      <div class="hmeta">
+        <div class="hmeta-l">Rol</div>
+        <div class="hmeta-v">Product Manager</div>
+      </div>
+      <div class="hmeta">
+        <div class="hmeta-l">Período</div>
+        <div class="hmeta-v">Enero – Mayo 2026</div>
+      </div>
+      <div class="hmeta">
+        <div class="hmeta-l">Equipo</div>
+        <div class="hmeta-v">1 persona</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KPIs -->
+  <section class="kpis">
+    <div class="kpi">
+      <div class="kpi-l"><span>Proyectos identificados</span></div>
+      <div class="kpi-v">21</div>
+      <div class="kpi-s">4 activos · 2 en dev · 15 pipeline</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-l"><span>En producción</span></div>
+      <div class="kpi-v red">4</div>
+      <div class="kpi-s">Listos para usar</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-l"><span>En desarrollo</span></div>
+      <div class="kpi-v">2</div>
+      <div class="kpi-s">Casi listos para liberar</div>
+    </div>
+    <div class="kpi clickable" onclick="openModal('calc-total-potencial')">
+      <div class="kpi-l"><span>Potencial al escalar</span><span class="calc-icon">⊕ ver cálculo</span></div>
+      <div class="kpi-v red">~17 FTE</div>
+      <div class="kpi-s">Equivalente liberado al año</div>
+    </div>
+  </section>
+
+  <!-- PROYECTOS -->
+  <section class="section">
+    <div class="sh">
+      <div class="sh-l">
+        <div class="sh-num">01</div>
+        <div class="sh-t">El portafolio</div>
+      </div>
+      <div class="sh-s">21 proyectos agrupados por área. Clickeá cada categoría para desplegar. Los filtros por estado se aplican a todo el portafolio.</div>
+    </div>
+
+    <div class="disclaimer">
+      <div class="disclaimer-i">⏱</div>
+      <div><strong>Sobre los números:</strong> mostramos <strong style="color:var(--white)">tiempo proyectado a liberar</strong> en lugar de USD. Es más verificable y no compromete cifras presupuestarias. La unidad <strong style="color:var(--white)">FTE (Full-Time Equivalent)</strong> equivale a una persona full-time durante un año (~2,000 horas). Algunos casos incluyen un USD equivalente discreto como referencia (basado en tarifa USD 25/h, perfil junior-mid editorial). Los cálculos son clickeables para ver el detalle.</div>
+    </div>
+
+    <div class="filters">
+      <button class="fbtn on" data-filter="all">Todos <span class="count">21</span></button>
+      <button class="fbtn" data-filter="prod">En producción <span class="count">4</span></button>
+      <button class="fbtn" data-filter="dev">En desarrollo <span class="count">1</span></button>
+      <button class="fbtn" data-filter="pipe">Pipeline <span class="count">16</span></button>
+    </div>
+
+    <!-- ACORDEONES POR CATEGORÍA -->
+    <div id="categorias-wrapper">
+      <div class="cat-group" data-cat="editorial">
+        <div class="cat-head" onclick="toggleCat(this)">
+          <div class="cat-ico">📰</div>
+          <div class="cat-info">
+            <div class="cat-t">Editorial</div>
+            <div class="cat-s">Herramientas para periodistas, editores y correctores. El corazón del producto Forbes.</div>
+          </div>
+          <div class="cat-meta">
+            <div class="cat-meta-c"><div class="cat-meta-v" id="cat-ed-count">12</div><div class="cat-meta-l">Proyectos</div></div>
+          </div>
+          <div class="cat-chev">▾</div>
+        </div>
+        <div class="cat-body"><div class="cat-body-inner"><div class="grid" data-target="editorial"></div></div></div>
+      </div>
+
+      <div class="cat-group" data-cat="comercial">
+        <div class="cat-head" onclick="toggleCat(this)">
+          <div class="cat-ico">💼</div>
+          <div class="cat-info">
+            <div class="cat-t">Comercial</div>
+            <div class="cat-s">Productos para branded content, ventas, propuestas y micrositios de clientes.</div>
+          </div>
+          <div class="cat-meta">
+            <div class="cat-meta-c"><div class="cat-meta-v" id="cat-co-count">5</div><div class="cat-meta-l">Proyectos</div></div>
+          </div>
+          <div class="cat-chev">▾</div>
+        </div>
+        <div class="cat-body"><div class="cat-body-inner"><div class="grid" data-target="comercial"></div></div></div>
+      </div>
+
+      <div class="cat-group" data-cat="ops">
+        <div class="cat-head" onclick="toggleCat(this)">
+          <div class="cat-ico">⚙️</div>
+          <div class="cat-info">
+            <div class="cat-t">Operaciones</div>
+            <div class="cat-s">Automatización de procesos internos, pauta digital, data, audiovisual y monitoreo.</div>
+          </div>
+          <div class="cat-meta">
+            <div class="cat-meta-c"><div class="cat-meta-v" id="cat-op-count">4</div><div class="cat-meta-l">Proyectos</div></div>
+          </div>
+          <div class="cat-chev">▾</div>
+        </div>
+        <div class="cat-body"><div class="cat-body-inner"><div class="grid" data-target="ops"></div></div></div>
+      </div>
+    </div>
+
+    <!-- POOL DE CARDS (se mueven a sus categorías al cargar) -->
+    <div id="cards-pool" style="display:none">
+
+    <div class="grid">
+
+      <!-- 1. BRAND VOICE -->
+      <article class="card featured" id="card-brandvoice" data-status="prod" data-area="comercial">
+        <div class="card-h">
+          <div class="card-ico">📡</div>
+          <div class="card-h-r">
+            <div class="card-cat">Branded Content · Comercial</div>
+            <div class="card-t">Forbes Brand Voice Generator</div>
+          </div>
+          <div class="status s-prod">En producción</div>
+        </div>
+        <div class="usage-row">
+          <div class="usage-l">Estado de adopción</div>
+          <div class="usage-tag u-used"><div class="usage-dot"></div>Usado</div>
+        </div>
+        <div class="card-b">
+          <p class="card-d">Genera notas de contenido patrocinado completas a partir de un brief del cliente. Cuatro agentes de IA trabajan en cadena: uno define la estrategia editorial, otro redacta, otro edita con estilo Forbes, y otro optimiza para SEO. <strong style="color:var(--white)">El modelo está armado para sacar tanto notas print como digitales</strong>, adaptando estructura y extensión a cada formato.</p>
+          <div class="card-section">
+            <div class="cs-l">Agentes que trabajan</div>
+            <div class="agents-row">
+              <span class="agent-pill red">Estratega</span>
+              <span class="agent-pill red">Redactor</span>
+              <span class="agent-pill red">Editor</span>
+              <span class="agent-pill red">SEO</span>
+            </div>
+          </div>
+          <div class="card-section">
+            <div class="cs-l">Disponible en toda la región · solo implementado en</div>
+            <div class="coverage">
+              <span class="cov used">RD</span>
+              <span class="cov available">MX</span>
+              <span class="cov available">CO</span>
+              <span class="cov available">PE</span>
+              <span class="cov available">CL</span>
+              <span class="cov available">CAM</span>
+            </div>
+          </div>
+          <div class="workflow-mini" onclick="openModal('wf-brandvoice')">
+            <div class="wf-mini-l"><span>Cómo funciona</span><span class="wf-mini-expand">VER DETALLE →</span></div>
+            <div class="wf-flow">
+              <div class="wf-node"><div class="wf-node-ico start">📋</div><div class="wf-node-l">Brief</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">🎯</div><div class="wf-node-l">Estratega</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">✍️</div><div class="wf-node-l">Redactor</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">📝</div><div class="wf-node-l">Editor</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">🔎</div><div class="wf-node-l">SEO</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico end">📄</div><div class="wf-node-l">Nota</div></div>
+            </div>
+          </div>
+          <div class="metrics">
+            <div class="metric clickable" onclick="openModal('calc-bv-eficiencia')">
+              <div class="m-l">Ahorro / nota</div>
+              <div class="m-v green">75%</div>
+              <div class="m-s">vs redacción manual</div>
+            </div>
+            <div class="metric clickable" onclick="openModal('calc-bv-ahorro')">
+              <div class="m-l">Tiempo liberado / año</div>
+              <div class="m-v">~3,800 h</div>
+              <div class="m-s">Si todos los países adoptan · ~USD 95K equiv.</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2. GENERADOR EDITORIAL -->
+      <article class="card" id="card-editorial" data-status="prod" data-area="editorial">
+        <div class="card-h">
+          <div class="card-ico">✍️</div>
+          <div class="card-h-r">
+            <div class="card-cat">Editorial</div>
+            <div class="card-t">Generador de Contenido Editorial IA</div>
+          </div>
+          <div class="status s-dev">Listo · Sin lanzar</div>
+        </div>
+        <div class="usage-row">
+          <div class="usage-l">Estado de adopción</div>
+          <div class="usage-tag u-ready"><div class="usage-dot"></div>Listo sin usar</div>
+        </div>
+        <div class="card-b">
+          <p class="card-d">Asistente para periodistas que genera primeras versiones de notas editoriales a partir de un brief, ya sea para notas propias o adaptación de notas de agencia (EFE, AP, Reuters). Mantiene el tono Forbes y respeta la estructura periodística. <strong style="color:var(--gold)">Pendiente de lanzamiento formal — aún sin presentar a redacciones.</strong></p>
+          <div class="card-section">
+            <div class="cs-l">Agentes que trabajan</div>
+            <div class="agents-row">
+              <span class="agent-pill red">Analista</span>
+              <span class="agent-pill red">Estructurador</span>
+              <span class="agent-pill red">Redactor</span>
+              <span class="agent-pill red">Editor</span>
+              <span class="agent-pill red">SEO</span>
+            </div>
+          </div>
+          <div class="card-section">
+            <div class="cs-l">Cobertura</div>
+            <div class="coverage">
+              <span class="cov available">Sin uso real todavía</span>
+            </div>
+          </div>
+          <div class="workflow-mini" onclick="openModal('wf-editorial')">
+            <div class="wf-mini-l"><span>Cómo funciona</span><span class="wf-mini-expand">VER DETALLE →</span></div>
+            <div class="wf-flow">
+              <div class="wf-node"><div class="wf-node-ico start">📋</div><div class="wf-node-l">Brief</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">🔍</div><div class="wf-node-l">Analista</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">🏗️</div><div class="wf-node-l">Estructura</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">✍️</div><div class="wf-node-l">Redactor</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">📝</div><div class="wf-node-l">Editor</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico end">📄</div><div class="wf-node-l">Borrador</div></div>
+            </div>
+          </div>
+          <div class="metrics">
+            <div class="metric clickable" onclick="openModal('calc-ed-eficiencia')">
+              <div class="m-l">Tiempo / nota proyectado</div>
+              <div class="m-v gold">−65%</div>
+              <div class="m-s">Borrador inicial</div>
+            </div>
+            <div class="metric clickable" onclick="openModal('calc-ed-ahorro')">
+              <div class="m-l">Tiempo liberado / año</div>
+              <div class="m-v">~2,800 h</div>
+              <div class="m-s">Por edición · escalable 6x · ~USD 70K equiv.</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3. EDITORIAL CHECKER PDF -->
+      <article class="card featured" id="card-checker-pdf" data-status="prod" data-area="editorial">
+        <div class="card-h">
+          <div class="card-ico">🔍</div>
+          <div class="card-h-r">
+            <div class="card-cat">Editorial · Calidad</div>
+            <div class="card-t">Editorial AI Checker (PDF)</div>
+          </div>
+          <div class="status s-prod">En producción</div>
+        </div>
+        <div class="usage-row">
+          <div class="usage-l">Estado de adopción</div>
+          <div class="usage-tag u-used"><div class="usage-dot"></div>Usado</div>
+        </div>
+        <div class="card-b">
+          <p class="card-d">Revisión final de calidad sobre PDFs ya diagramados. Detecta erratas, inconsistencias de estilo, problemas de formato y errores tipográficos antes de mandar a imprenta o publicar online. Pensado como segundo par de ojos para correctores de estilo.</p>
+          <div class="card-section">
+            <div class="cs-l">Agentes que trabajan</div>
+            <div class="agents-row">
+              <span class="agent-pill red">Detector de erratas</span>
+              <span class="agent-pill red">Validador de estilo</span>
+            </div>
+          </div>
+          <div class="card-section">
+            <div class="cs-l">Implementado en</div>
+            <div class="coverage">
+              <span class="cov used">CL</span>
+              <span class="cov used">PE</span>
+            </div>
+          </div>
+          <div class="workflow-mini" onclick="openModal('wf-checker-pdf')">
+            <div class="wf-mini-l"><span>Cómo funciona</span><span class="wf-mini-expand">VER DETALLE →</span></div>
+            <div class="wf-flow">
+              <div class="wf-node"><div class="wf-node-ico start">📑</div><div class="wf-node-l">PDF</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">🔍</div><div class="wf-node-l">Erratas</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">📐</div><div class="wf-node-l">Estilo</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico end">📋</div><div class="wf-node-l">Reporte</div></div>
+            </div>
+          </div>
+          <div class="metrics">
+            <div class="metric clickable" onclick="openModal('calc-pdf-eficiencia')">
+              <div class="m-l">Errores detectados</div>
+              <div class="m-v gold">+40%</div>
+              <div class="m-s">vs revisión humana sola</div>
+            </div>
+            <div class="metric clickable" onclick="openModal('calc-pdf-ahorro')">
+              <div class="m-l">Horas-corrector / año</div>
+              <div class="m-v">~1,400 h</div>
+              <div class="m-s">CL + PE actuales · ~USD 35K equiv.</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4. ADS AUTOMATION -->
+      <article class="card featured" id="card-ads" data-status="prod" data-area="ops">
+        <div class="card-h">
+          <div class="card-ico">📊</div>
+          <div class="card-h-r">
+            <div class="card-cat">Operaciones · Pauta Digital</div>
+            <div class="card-t">Ads Automation Suite</div>
+          </div>
+          <div class="status s-prod">En producción</div>
+        </div>
+        <div class="usage-row">
+          <div class="usage-l">Estado de adopción</div>
+          <div class="usage-tag u-used"><div class="usage-dot"></div>Usado</div>
+        </div>
+        <div class="card-b">
+          <p class="card-d">Suite de 9 automatizaciones que cubre todo el ciclo de la pauta digital: solicitud de campañas Boost y Social Sale, ciclo de vida, dashboards diarios y quincenales de inversión, notificaciones por estado, procesamiento de facturas Meta y auditoría cruzada.</p>
+          <div class="card-section">
+            <div class="cs-l">Procesos automatizados</div>
+            <div class="agents-row">
+              <span class="agent-pill">Solicitud</span>
+              <span class="agent-pill">Ciclo de vida</span>
+              <span class="agent-pill">Dashboard diario</span>
+              <span class="agent-pill">Dashboard quincenal</span>
+              <span class="agent-pill">Auditor Meta</span>
+              <span class="agent-pill">+4 más</span>
+            </div>
+          </div>
+          <div class="card-section">
+            <div class="cs-l">Implementado en</div>
+            <div class="coverage">
+              <span class="cov used">MX</span>
+            </div>
+          </div>
+          <div class="workflow-mini" onclick="openModal('wf-ads')">
+            <div class="wf-mini-l"><span>Cómo funciona</span><span class="wf-mini-expand">VER DETALLE →</span></div>
+            <div class="wf-flow">
+              <div class="wf-node"><div class="wf-node-ico start">📝</div><div class="wf-node-l">Solicitud</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico process">📊</div><div class="wf-node-l">Trello</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico process">📧</div><div class="wf-node-l">Notif.</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico process">💰</div><div class="wf-node-l">Facturas</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico end">📈</div><div class="wf-node-l">Dashboard</div></div>
+            </div>
+          </div>
+          <div class="metrics">
+            <div class="metric clickable" onclick="openModal('calc-ads-eficiencia')">
+              <div class="m-l">Horas / mes ahorradas</div>
+              <div class="m-v green">~120</div>
+              <div class="m-s">Equivalente a medio FTE</div>
+            </div>
+            <div class="metric clickable" onclick="openModal('calc-ads-ahorro')">
+              <div class="m-l">FTE liberado</div>
+              <div class="m-v">~0.7 FTE</div>
+              <div class="m-s">Horas + reducción errores · ~USD 80K equiv.</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 5. EDITORIAL CHECKER PRE-DISEÑO -->
+      <article class="card" id="card-checker-pre" data-status="dev" data-area="editorial">
+        <div class="card-h">
+          <div class="card-ico">✓</div>
+          <div class="card-h-r">
+            <div class="card-cat">Editorial · Calidad</div>
+            <div class="card-t">Editorial Checker Pre-Diseño</div>
+          </div>
+          <div class="status s-dev">Casi listo</div>
+        </div>
+        <div class="usage-row">
+          <div class="usage-l">Estado de adopción</div>
+          <div class="usage-tag u-ready"><div class="usage-dot"></div>En desarrollo</div>
+        </div>
+        <div class="card-b">
+          <p class="card-d">Corrector editorial sobre el texto antes de pasar a diseño. Recibe documentos en múltiples formatos, detecta errores y genera un Google Doc con resaltado y comentarios anclados. <strong style="color:var(--gold)">En proceso:</strong> permitir editar desde el HTML y exportar listo o mandar directo a dirección de arte.</p>
+          <div class="card-section">
+            <div class="cs-l">Agentes que trabajan</div>
+            <div class="agents-row">
+              <span class="agent-pill red">Corrector</span>
+              <span class="agent-pill red">Anotador contextual</span>
+            </div>
+          </div>
+          <div class="card-section">
+            <div class="cs-l">Bloqueante</div>
+            <div class="cs-v">Definir flujo de aprobación con editores. Decidir si el "Ray" final lo recibe en Docs o en HTML.</div>
+          </div>
+          <div class="workflow-mini" onclick="openModal('wf-checker-pre')">
+            <div class="wf-mini-l"><span>Cómo funciona</span><span class="wf-mini-expand">VER DETALLE →</span></div>
+            <div class="wf-flow">
+              <div class="wf-node"><div class="wf-node-ico start">📄</div><div class="wf-node-l">Texto</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">🔍</div><div class="wf-node-l">Corrector</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">💬</div><div class="wf-node-l">Anotador</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico process">🖥️</div><div class="wf-node-l">HTML edit</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico end">→ Ray</div><div class="wf-node-l">Diseño</div></div>
+            </div>
+          </div>
+          <div class="metrics">
+            <div class="metric clickable" onclick="openModal('calc-pre-eficiencia')">
+              <div class="m-l">Listo para producción</div>
+              <div class="m-v gold">85%</div>
+              <div class="m-s">Faltan 2-3 sprints</div>
+            </div>
+            <div class="metric clickable" onclick="openModal('calc-pre-ahorro')">
+              <div class="m-l">Tiempo liberado / año</div>
+              <div class="m-v">~1,800 h</div>
+              <div class="m-s">Al liberar a producción · ~USD 45K equiv.</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 6. PIPELINE CONTENIDO A DISEÑO -->
+      <article class="card" id="card-pipeline-arte" data-status="pipe" data-area="editorial">
+        <div class="card-h">
+          <div class="card-ico">🎨</div>
+          <div class="card-h-r">
+            <div class="card-cat">Editorial + Diseño</div>
+            <div class="card-t">Pipeline Contenido → Dirección de Arte</div>
+          </div>
+          <div class="status s-pipe">Pipeline</div>
+        </div>
+        <div class="usage-row">
+          <div class="usage-l">Estado de adopción</div>
+          <div class="usage-tag u-notused"><div class="usage-dot"></div>Sin desarrollar</div>
+        </div>
+        <div class="card-b">
+          <p class="card-d">Una vez que el contenido sale aprobado del generador, pasa automáticamente a dirección de arte ya con un diseño base listo para ajustar. <strong>Hoy ese handoff se hace por mail</strong>, lo que genera fricción, pérdida de versiones y horas perdidas.</p>
+          <div class="card-section">
+            <div class="cs-l">Por qué importa</div>
+            <div class="cs-v">El handoff por mail entre redacción y diseño rompe el flujo, deja versiones colgadas en hilos y obliga al área de diseño a re-leer todo. Cerrar este loop saca al equipo del modo "ping-pong" y libera al área de diseño para el trabajo creativo de verdad.</div>
+          </div>
+          <div class="card-section">
+            <div class="cs-l">Requiere</div>
+            <div class="agents-row">
+              <span class="agent-pill">Acuerdo con Dir. Arte</span>
+              <span class="agent-pill">Plantillas base</span>
+              <span class="agent-pill">3 semanas dev</span>
+            </div>
+          </div>
+          <div class="workflow-mini" onclick="openModal('wf-arte')">
+            <div class="wf-mini-l"><span>Cómo funciona</span><span class="wf-mini-expand">VER DETALLE →</span></div>
+            <div class="wf-flow">
+              <div class="wf-node"><div class="wf-node-ico start">✓</div><div class="wf-node-l">Texto OK</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">🎨</div><div class="wf-node-l">Maquetador</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico process">📐</div><div class="wf-node-l">Plantilla</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico end">🎨</div><div class="wf-node-l">Dir. Arte</div></div>
+            </div>
+          </div>
+          <div class="metrics">
+            <div class="metric clickable" onclick="openModal('calc-arte-eficiencia')">
+              <div class="m-l">Inversión</div>
+              <div class="m-v gold">Baja</div>
+              <div class="m-s">Sobre infra existente</div>
+            </div>
+            <div class="metric clickable" onclick="openModal('calc-arte-ahorro')">
+              <div class="m-l">Tiempo liberado / año</div>
+              <div class="m-v">~2,400 h</div>
+              <div class="m-s">Regional · ~USD 60K equiv.</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 7. SUPERMETRICS + MCP -->
+      <article class="card" id="card-supermetrics" data-status="pipe" data-area="ops">
+        <div class="card-h">
+          <div class="card-ico">📈</div>
+          <div class="card-h-r">
+            <div class="card-cat">Data · Audiencias</div>
+            <div class="card-t">Supermetrics + MCP</div>
+          </div>
+          <div class="status s-pipe">Pipeline</div>
+        </div>
+        <div class="usage-row">
+          <div class="usage-l">Estado de adopción</div>
+          <div class="usage-tag u-notused"><div class="usage-dot"></div>Sin desarrollar</div>
+        </div>
+        <div class="card-b">
+          <p class="card-d">Contratación de Supermetrics conectado vía MCP para que los equipos comerciales y editoriales puedan pedir data de audiencias en redes sociales <strong>en lenguaje natural</strong>. Hoy esa data está fragmentada entre cinco plataformas distintas.</p>
+          <div class="card-section">
+            <div class="cs-l">Por qué importa</div>
+            <div class="cs-v">Pitches comerciales más fuertes (data en tiempo real para clientes), decisiones editoriales basadas en performance real, no en intuición. Es la base de datos que falta hoy para el resto del ecosistema.</div>
+          </div>
+          <div class="card-section">
+            <div class="cs-l">Requiere</div>
+            <div class="agents-row">
+              <span class="agent-pill">Aprobación de presupuesto</span>
+              <span class="agent-pill">Licencia Supermetrics</span>
+            </div>
+          </div>
+          <div class="workflow-mini" onclick="openModal('wf-supermetrics')">
+            <div class="wf-mini-l"><span>Cómo funciona</span><span class="wf-mini-expand">VER DETALLE →</span></div>
+            <div class="wf-flow">
+              <div class="wf-node"><div class="wf-node-ico start">💬</div><div class="wf-node-l">Pregunta</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">🧠</div><div class="wf-node-l">MCP</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico process">📊</div><div class="wf-node-l">Supermetrics</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico end">📈</div><div class="wf-node-l">Respuesta</div></div>
+            </div>
+          </div>
+          <div class="metrics">
+            <div class="metric clickable" onclick="openModal('calc-sm-eficiencia')">
+              <div class="m-l">Inversión anual</div>
+              <div class="m-v gold">~USD 18K</div>
+              <div class="m-s">Licencia Supermetrics</div>
+            </div>
+            <div class="metric clickable" onclick="openModal('calc-sm-ahorro')">
+              <div class="m-l">Tiempo + revenue</div>
+              <div class="m-v">~1,000 h</div>
+              <div class="m-s">Horas + revenue comercial · ~USD 110K equiv.</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 8. CONTRIBUTORS REGIONAL -->
+      <article class="card" id="card-contributors" data-status="pipe" data-area="editorial">
+        <div class="card-h">
+          <div class="card-ico">🌎</div>
+          <div class="card-h-r">
+            <div class="card-cat">Editorial · Regional</div>
+            <div class="card-t">Plataforma de Contributors Regional</div>
+          </div>
+          <div class="status s-pipe">Pipeline</div>
+        </div>
+        <div class="usage-row">
+          <div class="usage-l">Estado de adopción</div>
+          <div class="usage-tag u-notused"><div class="usage-dot"></div>Sin desarrollar</div>
+        </div>
+        <div class="card-b">
+          <p class="card-d">Plataforma única para contributors: suben una nota una sola vez y se replica y publica en todos los Forbes regionales con <strong>un solo click</strong>, respetando las adaptaciones de cada edición. Es el proyecto con más potencial estratégico.</p>
+          <div class="card-section">
+            <div class="cs-l">Por qué importa</div>
+            <div class="cs-v">Multiplica el output editorial sin multiplicar el costo. Un contributor de calidad alcanza a toda la región. Hoy cada edición duplica esfuerzo subiendo lo mismo en CMSs distintos.</div>
+          </div>
+          <div class="card-section">
+            <div class="cs-l">Requiere</div>
+            <div class="agents-row">
+              <span class="agent-pill">Alineación regional</span>
+              <span class="agent-pill">Integración CMSs</span>
+              <span class="agent-pill">Squad dedicado</span>
+            </div>
+          </div>
+          <div class="workflow-mini" onclick="openModal('wf-contributors')">
+            <div class="wf-mini-l"><span>Cómo funciona</span><span class="wf-mini-expand">VER DETALLE →</span></div>
+            <div class="wf-flow">
+              <div class="wf-node"><div class="wf-node-ico start">✍️</div><div class="wf-node-l">Sube nota</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">🌐</div><div class="wf-node-l">Adaptador</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico process">✅</div><div class="wf-node-l">Aprob. local</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico end">🌎</div><div class="wf-node-l">6 países</div></div>
+            </div>
+          </div>
+          <div class="metrics">
+            <div class="metric clickable" onclick="openModal('calc-contrib-eficiencia')">
+              <div class="m-l">Complejidad</div>
+              <div class="m-v gold">Alta</div>
+              <div class="m-s">Política + técnica</div>
+            </div>
+            <div class="metric clickable" onclick="openModal('calc-contrib-ahorro')">
+              <div class="m-l">FTE liberados</div>
+              <div class="m-v red">~1.5 FTE</div>
+              <div class="m-s">+ multiplicación editorial · ~USD 280K equiv.</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 9. MICROSITIOS IA -->
+      <article class="card" id="card-micrositios" data-status="dev" data-area="comercial">
+        <div class="card-h">
+          <div class="card-ico">🧱</div>
+          <div class="card-h-r">
+            <div class="card-cat">Comercial · Producto</div>
+            <div class="card-t">Generación de Micrositios con IA</div>
+          </div>
+          <div class="status s-dev">En desarrollo</div>
+        </div>
+        <div class="usage-row">
+          <div class="usage-l">Estado de adopción</div>
+          <div class="usage-tag u-ready"><div class="usage-dot"></div>Fase 1 activa · Fase 2 en pipeline</div>
+        </div>
+        <div class="card-b">
+          <p class="card-d"><strong style="color:var(--white)">Ya estamos generando micrositios con IA usando diseño en Figma.</strong> El próximo paso es conectar vía MCP para que la IA extraiga directamente el código desde Figma y lo envíe a programación, cerrando el loop diseño → dev sin handoffs manuales.</p>
+          <div class="card-section">
+            <div class="cs-l">Por qué importa</div>
+            <div class="cs-v">Cada micrositio hoy lleva días de diseño y dev. Con la fase actual ya bajamos tiempos. Con MCP a producción, llegamos a horas. Habilita ofrecer micrositios como producto comercial estándar (no más como excepción).</div>
+          </div>
+          <div class="card-section">
+            <div class="cs-l">Próximo paso</div>
+            <div class="agents-row">
+              <span class="agent-pill red">Conexión MCP Figma → Dev</span>
+              <span class="agent-pill">Pipeline a producción</span>
+            </div>
+          </div>
+          <div class="workflow-mini" onclick="openModal('wf-micrositios')">
+            <div class="wf-mini-l"><span>Cómo funciona</span><span class="wf-mini-expand">VER DETALLE →</span></div>
+            <div class="wf-flow">
+              <div class="wf-node"><div class="wf-node-ico start">📋</div><div class="wf-node-l">Brief</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">🎨</div><div class="wf-node-l">Figma IA</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">🔗</div><div class="wf-node-l">MCP</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">💻</div><div class="wf-node-l">Código</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico end">🚀</div><div class="wf-node-l">Live</div></div>
+            </div>
+          </div>
+          <div class="metrics">
+            <div class="metric clickable" onclick="openModal('calc-micro-eficiencia')">
+              <div class="m-l">Reducción de tiempo</div>
+              <div class="m-v gold">−80%</div>
+              <div class="m-s">De días a horas</div>
+            </div>
+            <div class="metric clickable" onclick="openModal('calc-micro-ahorro')">
+              <div class="m-l">Tiempo liberado / año</div>
+              <div class="m-v">~1,000 h</div>
+              <div class="m-s">Diseño + dev regional</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="grid">
+
+      <!-- N1. SALES AI SUITE -->
+      <article class="card featured" data-status="pipe" data-area="comercial">
+        <div class="card-h">
+          <div class="card-ico">💼</div>
+          <div class="card-h-r">
+            <div class="card-cat">Comercial · Sistema integral</div>
+            <div class="card-t">Sales AI Suite</div>
+          </div>
+          <div class="status s-pipe">Pipeline</div>
+        </div>
+        <div class="usage-row">
+          <div class="usage-l">Estado de adopción</div>
+          <div class="usage-tag u-notused"><div class="usage-dot"></div>Sin desarrollar</div>
+          <span class="tag-complexity tag-c-med" style="margin-left:8px">Complejidad media</span>
+        </div>
+        <div class="card-b">
+          <p class="card-d">Sistema comercial completo con <strong style="color:var(--white)">dos puntos de entrada</strong> y un único motor de generación de propuestas.</p>
+          <div class="card-section">
+            <div class="cs-l">Punto de entrada 1 · Chatbot Media Kit</div>
+            <div class="cs-v">Prospect entra al media kit, deja sus datos y conversa con IA. Cuenta objetivos, presupuesto y target. Se origina la oportunidad comercial automáticamente.</div>
+          </div>
+          <div class="card-section">
+            <div class="cs-l">Punto de entrada 2 · Generador Interno</div>
+            <div class="cs-v">El equipo comercial mete un brief (de mail, reunión o CRM) y el sistema arma propuesta con casos similares, pricing sugerido y formato.</div>
+          </div>
+          <div class="card-section">
+            <div class="cs-l">Por qué fusionarlos</div>
+            <div class="cs-v">Ambos terminan en el mismo lugar: una propuesta comercial Forbes. Tienen el mismo motor pero distintos triggers. Como producto único es más fácil de mantener, escalar y vender internamente.</div>
+          </div>
+          <div class="workflow-mini" onclick="openModal('wf-sales-suite')">
+            <div class="wf-mini-l"><span>Cómo funciona</span><span class="wf-mini-expand">VER DETALLE →</span></div>
+            <div class="wf-flow">
+              <div class="wf-node"><div class="wf-node-ico start">👤</div><div class="wf-node-l">Lead / Brief</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">💬</div><div class="wf-node-l">Chat o Form</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">📋</div><div class="wf-node-l">Motor IA</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico human">👤</div><div class="wf-node-l">Comercial</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico end">📑</div><div class="wf-node-l">Propuesta</div></div>
+            </div>
+          </div>
+          <div class="metrics">
+            <div class="metric clickable" onclick="openModal('calc-sales-tiempo')">
+              <div class="m-l">Tiempo / propuesta</div>
+              <div class="m-v gold">−70%</div>
+              <div class="m-s">De días a horas</div>
+            </div>
+            <div class="metric clickable" onclick="openModal('calc-sales-impacto')">
+              <div class="m-l">Tiempo liberado</div>
+              <div class="m-v">~80 h/mes</div>
+              <div class="m-s">Equipo comercial regional</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- N2. CHATBOT EDITORIAL EN EL SITIO -->
+      <article class="card" data-status="pipe" data-area="editorial">
+        <div class="card-h">
+          <div class="card-ico">🔎</div>
+          <div class="card-h-r">
+            <div class="card-cat">Editorial · Audiencia</div>
+            <div class="card-t">Chatbot Editorial · "Preguntale a Forbes"</div>
+          </div>
+          <div class="status s-pipe">Pipeline</div>
+        </div>
+        <div class="usage-row">
+          <div class="usage-l">Estado de adopción</div>
+          <div class="usage-tag u-notused"><div class="usage-dot"></div>Sin desarrollar</div>
+          <span class="tag-complexity tag-c-med" style="margin-left:8px">Complejidad media</span>
+        </div>
+        <div class="card-b">
+          <p class="card-d">Los lectores entran al sitio y pueden preguntar sobre cualquier tema o noticia. La IA responde <strong>siempre con base en información publicada por Forbes</strong> y devuelve los artículos relacionados. Aumenta tiempo en sitio, profundidad de navegación y descubrimiento de archivo.</p>
+          <div class="card-section">
+            <div class="cs-l">Por qué importa</div>
+            <div class="cs-v">Activa el archivo histórico de Forbes (años de contenido valioso poco visitado). Habilita un producto nuevo: la consulta inteligente sobre el contenido Forbes. Diferenciador editorial fuerte.</div>
+          </div>
+          <div class="workflow-mini" onclick="openModal('wf-bot-editorial')">
+            <div class="wf-mini-l"><span>Cómo funciona</span><span class="wf-mini-expand">VER DETALLE →</span></div>
+            <div class="wf-flow">
+              <div class="wf-node"><div class="wf-node-ico start">💬</div><div class="wf-node-l">Pregunta</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico process">📚</div><div class="wf-node-l">Archivo</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">🧠</div><div class="wf-node-l">IA RAG</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico end">📰</div><div class="wf-node-l">Resp + notas</div></div>
+            </div>
+          </div>
+          <div class="metrics">
+            <div class="metric">
+              <div class="m-l">Engagement</div>
+              <div class="m-v gold">+45%</div>
+              <div class="m-s">Tiempo en sitio</div>
+            </div>
+            <div class="metric">
+              <div class="m-l">Engagement nuevo</div>
+              <div class="m-v">+45%</div>
+              <div class="m-s">Tiempo en sitio · ~USD 90K equiv.</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- N3. F+ SNACK MACHINE -->
+      <article class="card featured" data-status="pipe" data-area="ops">
+        <div class="card-h">
+          <div class="card-ico">🎬</div>
+          <div class="card-h-r">
+            <div class="card-cat">F+ · Audiovisual</div>
+            <div class="card-t">F+ Snack Machine</div>
+          </div>
+          <div class="status s-pipe">Pipeline</div>
+        </div>
+        <div class="usage-row">
+          <div class="usage-l">Estado de adopción</div>
+          <div class="usage-tag u-notused"><div class="usage-dot"></div>Sin desarrollar</div>
+          <span class="tag-complexity tag-c-med" style="margin-left:8px">Complejidad media</span>
+        </div>
+        <div class="card-b">
+          <p class="card-d">Todo hero content largo de F+ entra al flujo y se transforma automáticamente en <strong>snacks cortos con captions y copys listos para publicar</strong> en Instagram, TikTok, YouTube Shorts y X. Multiplica el output del programa sin sumar horas de producción.</p>
+          <div class="card-section">
+            <div class="cs-l">Por qué importa</div>
+            <div class="cs-v">F+ produce contenido premium de muy alto costo. Hoy ese contenido vive una vez y se olvida. Esta automatización lo convierte en 10-15 piezas por episodio, expandiendo alcance sin costos extra.</div>
+          </div>
+          <div class="workflow-mini" onclick="openModal('wf-fplus')">
+            <div class="wf-mini-l"><span>Cómo funciona</span><span class="wf-mini-expand">VER DETALLE →</span></div>
+            <div class="wf-flow">
+              <div class="wf-node"><div class="wf-node-ico start">🎥</div><div class="wf-node-l">Hero</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">✂️</div><div class="wf-node-l">Cortes</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">📝</div><div class="wf-node-l">Captions</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">💬</div><div class="wf-node-l">Copys</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico end">📱</div><div class="wf-node-l">Publica</div></div>
+            </div>
+          </div>
+          <div class="metrics">
+            <div class="metric">
+              <div class="m-l">Piezas / episodio</div>
+              <div class="m-v gold">10-15</div>
+              <div class="m-s">vs 1-2 actuales</div>
+            </div>
+            <div class="metric">
+              <div class="m-l">Horas de prod. / año</div>
+              <div class="m-v">~1,500 h</div>
+              <div class="m-s">Sin sumar a producción · ~USD 120K equiv.</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- N4. MULTIPLICADOR DE FORMATO -->
+      <article class="card" data-status="pipe" data-area="editorial">
+        <div class="card-h">
+          <div class="card-ico">🔀</div>
+          <div class="card-h-r">
+            <div class="card-cat">Editorial · Distribución</div>
+            <div class="card-t">Multiplicador de Formato</div>
+          </div>
+          <div class="status s-pipe">Pipeline</div>
+        </div>
+        <div class="usage-row">
+          <div class="usage-l">Estado de adopción</div>
+          <div class="usage-tag u-notused"><div class="usage-dot"></div>Sin desarrollar</div>
+          <span class="tag-complexity tag-c-easy" style="margin-left:8px">Quick win</span>
+        </div>
+        <div class="card-b">
+          <p class="card-d">Una nota editorial larga entra al flujo y sale convertida en <strong>hilo de X, carrusel de Instagram, script de reel, copy de LinkedIn y push notification</strong>. Cada formato adaptado al tono del canal sin perder la esencia editorial.</p>
+          <div class="card-section">
+            <div class="cs-l">Por qué importa</div>
+            <div class="cs-v">Hoy el equipo de redes hace esto a mano cuando puede. Mucho contenido valioso no se promueve por falta de tiempo. Este flujo asegura que cada nota llegue a toda la audiencia, no solo a quien la lee directo.</div>
+          </div>
+          <div class="workflow-mini" onclick="openModal('wf-multiplicador')">
+            <div class="wf-mini-l"><span>Cómo funciona</span><span class="wf-mini-expand">VER DETALLE →</span></div>
+            <div class="wf-flow">
+              <div class="wf-node"><div class="wf-node-ico start">📄</div><div class="wf-node-l">Nota</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">🐦</div><div class="wf-node-l">X</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">📸</div><div class="wf-node-l">IG</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">💼</div><div class="wf-node-l">LinkedIn</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico end">🔔</div><div class="wf-node-l">Push</div></div>
+            </div>
+          </div>
+          <div class="metrics">
+            <div class="metric">
+              <div class="m-l">Alcance esperado</div>
+              <div class="m-v gold">+5x</div>
+              <div class="m-s">Por nota</div>
+            </div>
+            <div class="metric">
+              <div class="m-l">Tiempo CM / año</div>
+              <div class="m-v">~1,200 h</div>
+              <div class="m-s">+ alcance multiplicado · ~USD 75K equiv.</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- N5. ASISTENTE DE RESEARCH -->
+      <article class="card" data-status="pipe" data-area="editorial">
+        <div class="card-h">
+          <div class="card-ico">🔬</div>
+          <div class="card-h-r">
+            <div class="card-cat">Editorial · Investigación</div>
+            <div class="card-t">Asistente de Research para Periodistas</div>
+          </div>
+          <div class="status s-pipe">Pipeline</div>
+        </div>
+        <div class="usage-row">
+          <div class="usage-l">Estado de adopción</div>
+          <div class="usage-tag u-notused"><div class="usage-dot"></div>Sin desarrollar</div>
+          <span class="tag-complexity tag-c-easy" style="margin-left:8px">Quick win</span>
+        </div>
+        <div class="card-b">
+          <p class="card-d">El periodista le pasa un tema. El agente busca antecedentes en archivo Forbes + web + bases especializadas y devuelve un brief con <strong>datos, fuentes citables, contexto histórico y ángulos posibles</strong>. Ahorra 1-2 horas por nota antes de escribir.</p>
+          <div class="card-section">
+            <div class="cs-l">Por qué importa</div>
+            <div class="cs-v">Una de las quejas más comunes de los periodistas: "no tengo tiempo para investigar bien". Este agente devuelve ese tiempo y eleva la calidad de las notas con datos verificables.</div>
+          </div>
+          <div class="workflow-mini" onclick="openModal('wf-research')">
+            <div class="wf-mini-l"><span>Cómo funciona</span><span class="wf-mini-expand">VER DETALLE →</span></div>
+            <div class="wf-flow">
+              <div class="wf-node"><div class="wf-node-ico start">📝</div><div class="wf-node-l">Tema</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">📚</div><div class="wf-node-l">Archivo</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">🌐</div><div class="wf-node-l">Web</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">🧠</div><div class="wf-node-l">Síntesis</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico end">📋</div><div class="wf-node-l">Brief</div></div>
+            </div>
+          </div>
+          <div class="metrics">
+            <div class="metric">
+              <div class="m-l">Tiempo / nota</div>
+              <div class="m-v gold">−40%</div>
+              <div class="m-s">Pre-redacción</div>
+            </div>
+            <div class="metric">
+              <div class="m-l">Horas / periodista año</div>
+              <div class="m-v">~150 h</div>
+              <div class="m-s">Pre-redacción · ~USD 65K equiv. regional</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- N6. DETECTOR DE VIRALIDAD -->
+      <article class="card" data-status="pipe" data-area="editorial">
+        <div class="card-h">
+          <div class="card-ico">🚀</div>
+          <div class="card-h-r">
+            <div class="card-cat">Editorial · Producto</div>
+            <div class="card-t">Detector de Notas con Potencial Viral</div>
+          </div>
+          <div class="status s-pipe">Pipeline</div>
+        </div>
+        <div class="usage-row">
+          <div class="usage-l">Estado de adopción</div>
+          <div class="usage-tag u-notused"><div class="usage-dot"></div>Sin desarrollar</div>
+          <span class="tag-complexity tag-c-hard" style="margin-left:8px">Requiere squad técnico</span>
+        </div>
+        <div class="card-b">
+          <p class="card-d">Modelo que mira el feed editorial diario y predice qué notas van a performar mejor para <strong>priorizar promoción en redes y push notifications</strong>. No es solo un agente IA: requiere data science sobre histórico de performance Forbes.</p>
+          <div class="card-section">
+            <div class="cs-l">Squad necesario</div>
+            <div class="agents-row">
+              <span class="agent-pill red">1 Data Engineer</span>
+              <span class="agent-pill red">1 ML Engineer</span>
+              <span class="agent-pill">Acceso a histórico analytics</span>
+            </div>
+          </div>
+          <div class="card-section">
+            <div class="cs-l">Atención</div>
+            <div class="cs-v" style="color:#E85757">No es un workflow de n8n. Es un proyecto serio de modelo predictivo que necesita data engineer + ML engineer dedicados.</div>
+          </div>
+          <div class="workflow-mini" onclick="openModal('wf-viralidad')">
+            <div class="wf-mini-l"><span>Cómo funciona</span><span class="wf-mini-expand">VER DETALLE →</span></div>
+            <div class="wf-flow">
+              <div class="wf-node"><div class="wf-node-ico start">📰</div><div class="wf-node-l">Feed</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico process">📊</div><div class="wf-node-l">Histórico</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">🤖</div><div class="wf-node-l">Modelo ML</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico end">⭐</div><div class="wf-node-l">Ranking</div></div>
+            </div>
+          </div>
+          <div class="metrics">
+            <div class="metric">
+              <div class="m-l">Inversión</div>
+              <div class="m-v" style="color:#E85757">Alta</div>
+              <div class="m-s">Squad + data eng.</div>
+            </div>
+            <div class="metric">
+              <div class="m-l">Eficiencia promoción</div>
+              <div class="m-v">+35%</div>
+              <div class="m-s">Tráfico optimizado · ~USD 95K equiv.</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- N8. ASISTENTE DE VENTAS -->
+      <article class="card" data-status="pipe" data-area="comercial">
+        <div class="card-h">
+          <div class="card-ico">🤖</div>
+          <div class="card-h-r">
+            <div class="card-cat">Comercial · Soporte interno</div>
+            <div class="card-t">Asistente de Ventas con Contexto Forbes</div>
+          </div>
+          <div class="status s-pipe">Pipeline</div>
+        </div>
+        <div class="usage-row">
+          <div class="usage-l">Estado de adopción</div>
+          <div class="usage-tag u-notused"><div class="usage-dot"></div>Sin desarrollar</div>
+          <span class="tag-complexity tag-c-med" style="margin-left:8px">Complejidad media</span>
+        </div>
+        <div class="card-b">
+          <p class="card-d">Chatbot interno para el equipo comercial. Conoce <strong>todo el inventario, audiencias, casos de éxito y pricing</strong>. Arma pitches en minutos, responde dudas y prepara reuniones. Es "ChatGPT pero solo de Forbes" para vendedores.</p>
+          <div class="card-section">
+            <div class="cs-l">Por qué importa</div>
+            <div class="cs-v">Acelera el ramp-up de nuevos vendedores. Reduce errores de pricing. Habilita responder a clientes en tiempo real durante reuniones. Democratiza el conocimiento del equipo top.</div>
+          </div>
+          <div class="workflow-mini" onclick="openModal('wf-asistente-ventas')">
+            <div class="wf-mini-l"><span>Cómo funciona</span><span class="wf-mini-expand">VER DETALLE →</span></div>
+            <div class="wf-flow">
+              <div class="wf-node"><div class="wf-node-ico start">💬</div><div class="wf-node-l">Pregunta</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico process">📚</div><div class="wf-node-l">Base RAG</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">🧠</div><div class="wf-node-l">Síntesis</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico end">💡</div><div class="wf-node-l">Respuesta</div></div>
+            </div>
+          </div>
+          <div class="metrics">
+            <div class="metric">
+              <div class="m-l">Ramp-up vendedor</div>
+              <div class="m-v gold">−50%</div>
+              <div class="m-s">Tiempo a productividad</div>
+            </div>
+            <div class="metric">
+              <div class="m-l">Ramp-up vendedor</div>
+              <div class="m-v">−50%</div>
+              <div class="m-s">Tiempo a productividad · ~USD 85K equiv.</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- N9. REPORTES POST-CAMPAÑA -->
+      <article class="card" data-status="pipe" data-area="comercial">
+        <div class="card-h">
+          <div class="card-ico">📊</div>
+          <div class="card-h-r">
+            <div class="card-cat">Comercial · Post-venta</div>
+            <div class="card-t">Generador de Reportes Post-Campaña</div>
+          </div>
+          <div class="status s-pipe">Pipeline</div>
+        </div>
+        <div class="usage-row">
+          <div class="usage-l">Estado de adopción</div>
+          <div class="usage-tag u-notused"><div class="usage-dot"></div>Sin desarrollar</div>
+          <span class="tag-complexity tag-c-easy" style="margin-left:8px">Quick win</span>
+        </div>
+        <div class="card-b">
+          <p class="card-d">Al cerrar una campaña branded content, el agente arma automáticamente el reporte para el cliente con <strong>métricas, screenshots, contexto editorial y recomendaciones</strong> para próxima campaña. Hoy es una tarea que se posterga porque consume horas.</p>
+          <div class="card-section">
+            <div class="cs-l">Por qué importa</div>
+            <div class="cs-v">Buenos reportes post-campaña son clave para renovación de contratos. Hoy se entregan tarde, incompletos o no se entregan. Este automatismo eleva la percepción del servicio Forbes.</div>
+          </div>
+          <div class="workflow-mini" onclick="openModal('wf-reportes')">
+            <div class="wf-mini-l"><span>Cómo funciona</span><span class="wf-mini-expand">VER DETALLE →</span></div>
+            <div class="wf-flow">
+              <div class="wf-node"><div class="wf-node-ico start">✅</div><div class="wf-node-l">Cierre</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico process">📊</div><div class="wf-node-l">Métricas</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">📝</div><div class="wf-node-l">Narrativa</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">💡</div><div class="wf-node-l">Recomend.</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico end">📄</div><div class="wf-node-l">Reporte</div></div>
+            </div>
+          </div>
+          <div class="metrics">
+            <div class="metric">
+              <div class="m-l">Tiempo / reporte</div>
+              <div class="m-v gold">−85%</div>
+              <div class="m-s">vs manual</div>
+            </div>
+            <div class="metric">
+              <div class="m-l">Tiempo / reporte</div>
+              <div class="m-v">−85%</div>
+              <div class="m-s">+ tasa de renovación · ~USD 55K equiv.</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- N10. RESUMEN EJECUTIVO DE NOTAS -->
+      <article class="card" data-status="pipe" data-area="editorial">
+        <div class="card-h">
+          <div class="card-ico">📋</div>
+          <div class="card-h-r">
+            <div class="card-cat">Producto · Audiencia</div>
+            <div class="card-t">Resumen Ejecutivo de Notas Largas</div>
+          </div>
+          <div class="status s-pipe">Pipeline</div>
+        </div>
+        <div class="usage-row">
+          <div class="usage-l">Estado de adopción</div>
+          <div class="usage-tag u-notused"><div class="usage-dot"></div>Sin desarrollar</div>
+          <span class="tag-complexity tag-c-easy" style="margin-left:8px">Quick win</span>
+        </div>
+        <div class="card-b">
+          <p class="card-d">Cada nota de +1500 palabras tiene un botón "resumen IA" que devuelve los <strong>3 puntos clave en menos de 30 segundos</strong>. Aumenta consumo en mobile y mejora la experiencia del lector apurado sin desincentivar la lectura completa.</p>
+          <div class="card-section">
+            <div class="cs-l">Por qué importa</div>
+            <div class="cs-v">Forbes tiene mucho contenido premium largo. La audiencia mobile lo abandona por falta de tiempo. Este botón mantiene viva la audiencia que de otro modo se iría.</div>
+          </div>
+          <div class="workflow-mini" onclick="openModal('wf-resumen')">
+            <div class="wf-mini-l"><span>Cómo funciona</span><span class="wf-mini-expand">VER DETALLE →</span></div>
+            <div class="wf-flow">
+              <div class="wf-node"><div class="wf-node-ico start">👆</div><div class="wf-node-l">Click</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">🧠</div><div class="wf-node-l">IA</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico end">📋</div><div class="wf-node-l">3 puntos</div></div>
+            </div>
+          </div>
+          <div class="metrics">
+            <div class="metric">
+              <div class="m-l">Bounce rate</div>
+              <div class="m-v gold">−20%</div>
+              <div class="m-s">En mobile</div>
+            </div>
+            <div class="metric">
+              <div class="m-l">Retención mobile</div>
+              <div class="m-v">+20%</div>
+              <div class="m-s">Bounce rate más bajo · ~USD 35K equiv.</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- N11. PROCESADOR DE NOTAS DE PRENSA -->
+      <article class="card" data-status="pipe" data-area="editorial">
+        <div class="card-h">
+          <div class="card-ico">📨</div>
+          <div class="card-h-r">
+            <div class="card-cat">Editorial · Operación</div>
+            <div class="card-t">Procesador de Notas de Prensa</div>
+          </div>
+          <div class="status s-pipe">Pipeline</div>
+        </div>
+        <div class="usage-row">
+          <div class="usage-l">Estado de adopción</div>
+          <div class="usage-tag u-notused"><div class="usage-dot"></div>Sin desarrollar</div>
+          <span class="tag-complexity tag-c-easy" style="margin-left:8px">Quick win</span>
+        </div>
+        <div class="card-b">
+          <p class="card-d">Llegan 50+ notas de prensa por día por edición. El agente las <strong>filtra, clasifica por relevancia y agenda potencial, descarta el ruido</strong> y deja en bandeja solo lo que vale la pena revisar. Libera horas de filtro manual.</p>
+          <div class="card-section">
+            <div class="cs-l">Por qué importa</div>
+            <div class="cs-v">Hoy los editores pierden 1-2 horas al día filtrando spam de prensa. Este agente devuelve esas horas a tareas editoriales reales y asegura que ninguna nota relevante se pierda en el ruido.</div>
+          </div>
+          <div class="workflow-mini" onclick="openModal('wf-prensa')">
+            <div class="wf-mini-l"><span>Cómo funciona</span><span class="wf-mini-expand">VER DETALLE →</span></div>
+            <div class="wf-flow">
+              <div class="wf-node"><div class="wf-node-ico start">📧</div><div class="wf-node-l">Inbox</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">🎯</div><div class="wf-node-l">Clasif.</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">⭐</div><div class="wf-node-l">Ranking</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico end">📋</div><div class="wf-node-l">Bandeja top</div></div>
+            </div>
+          </div>
+          <div class="metrics">
+            <div class="metric">
+              <div class="m-l">Horas / día / edición</div>
+              <div class="m-v gold">−90%</div>
+              <div class="m-s">Filtro manual</div>
+            </div>
+            <div class="metric">
+              <div class="m-l">Tiempo / día / edición</div>
+              <div class="m-v">~1.5 h</div>
+              <div class="m-s">Filtro automático · ~USD 45K equiv.</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- N12. MONITOR DE MENCIONES -->
+      <article class="card" data-status="pipe" data-area="ops">
+        <div class="card-h">
+          <div class="card-ico">📡</div>
+          <div class="card-h-r">
+            <div class="card-cat">Operación · Marca</div>
+            <div class="card-t">Monitor de Menciones de Marca</div>
+          </div>
+          <div class="status s-pipe">Pipeline</div>
+        </div>
+        <div class="usage-row">
+          <div class="usage-l">Estado de adopción</div>
+          <div class="usage-tag u-notused"><div class="usage-dot"></div>Sin desarrollar</div>
+          <span class="tag-complexity tag-c-med" style="margin-left:8px">Complejidad media</span>
+        </div>
+        <div class="card-b">
+          <p class="card-d">Agente que rastrea menciones de Forbes en redes y medios. <strong>Alerta sobre crisis potenciales o oportunidades de respuesta</strong> en tiempo real. Protege la marca y habilita reacción rápida frente a temas sensibles.</p>
+          <div class="card-section">
+            <div class="cs-l">Por qué importa</div>
+            <div class="cs-v">Una crisis puede escalar en horas. Hoy detectamos cuando ya es tarde. Este monitor habilita respuesta proactiva del equipo de marca y comunicación.</div>
+          </div>
+          <div class="workflow-mini" onclick="openModal('wf-monitor')">
+            <div class="wf-mini-l"><span>Cómo funciona</span><span class="wf-mini-expand">VER DETALLE →</span></div>
+            <div class="wf-flow">
+              <div class="wf-node"><div class="wf-node-ico start">🌐</div><div class="wf-node-l">Redes/web</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">🔍</div><div class="wf-node-l">Rastreo</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">⚠️</div><div class="wf-node-l">Sentimiento</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico end">🚨</div><div class="wf-node-l">Alerta</div></div>
+            </div>
+          </div>
+          <div class="metrics">
+            <div class="metric">
+              <div class="m-l">Tiempo respuesta</div>
+              <div class="m-v gold">−80%</div>
+              <div class="m-s">A crisis o mención</div>
+            </div>
+            <div class="metric">
+              <div class="m-l">Tiempo de reacción</div>
+              <div class="m-v">−80%</div>
+              <div class="m-s">A crisis o mención · ~USD 40K equiv.</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- N13. DETECTOR DE PLAGIO -->
+      <article class="card" data-status="pipe" data-area="editorial">
+        <div class="card-h">
+          <div class="card-ico">🛡️</div>
+          <div class="card-h-r">
+            <div class="card-cat">Editorial · Calidad</div>
+            <div class="card-t">Detector de Plagio + Originalidad</div>
+          </div>
+          <div class="status s-pipe">Pipeline</div>
+        </div>
+        <div class="usage-row">
+          <div class="usage-l">Estado de adopción</div>
+          <div class="usage-tag u-notused"><div class="usage-dot"></div>Sin desarrollar</div>
+          <span class="tag-complexity tag-c-easy" style="margin-left:8px">Quick win</span>
+        </div>
+        <div class="card-b">
+          <p class="card-d">Antes de publicar, el agente revisa que la nota <strong>no tenga porciones idénticas a otras fuentes</strong> ni contenido reciclado sin atribución. Protege la marca Forbes contra accidentes editoriales y reclamos.</p>
+          <div class="card-section">
+            <div class="cs-l">Por qué importa</div>
+            <div class="cs-v">El costo reputacional de un caso de plagio detectado puede ser enorme. Este filtro automático antes de publicar es un seguro barato contra un riesgo costoso.</div>
+          </div>
+          <div class="workflow-mini" onclick="openModal('wf-plagio')">
+            <div class="wf-mini-l"><span>Cómo funciona</span><span class="wf-mini-expand">VER DETALLE →</span></div>
+            <div class="wf-flow">
+              <div class="wf-node"><div class="wf-node-ico start">📄</div><div class="wf-node-l">Nota</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">🔍</div><div class="wf-node-l">Comparar</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico agent">📊</div><div class="wf-node-l">Score</div></div>
+              <div class="wf-arrow">→</div>
+              <div class="wf-node"><div class="wf-node-ico end">✅</div><div class="wf-node-l">OK / Alerta</div></div>
+            </div>
+          </div>
+          <div class="metrics">
+            <div class="metric">
+              <div class="m-l">Riesgo evitado</div>
+              <div class="m-v gold">Alto</div>
+              <div class="m-s">Caso de plagio público</div>
+            </div>
+            <div class="metric">
+              <div class="m-l">Riesgo evitado</div>
+              <div class="m-v">Alto</div>
+              <div class="m-s">Reputación + ~USD 25K en tiempo</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    </div><!-- /cards-pool -->
+  </section>
+  <section class="support">
+    <div class="support-ico">🤝</div>
+    <div class="support-c">
+      <div class="support-l">Por qué necesitamos a los equipos</div>
+      <div class="support-t">Sin el apoyo de cada área no podemos <em>entrenar bien a los agentes.</em></div>
+      <div class="support-d">
+        Cada agente de IA mejora cuando aprende del expertise de las personas que ya hacen ese trabajo. Para diseñar los proyectos en profundidad y entrenar correctamente a los agentes necesitamos tiempo de los <strong>editores, correctores, diseñadores, comerciales y equipos operativos</strong> de toda la región. Sin ese aporte, los agentes funcionan en abstracto. Con él, aprenden el estilo, los criterios y las particularidades de cada edición. <strong>Es una inversión de horas, pero es la única forma de que estos productos sean realmente Forbes.</strong>
+      </div>
+    </div>
+  </section>
+
+  <!-- AHORRO -->
+  <section class="section">
+    <div class="sh">
+      <div class="sh-l">
+        <div class="sh-num">02</div>
+        <div class="sh-t">Tiempo ahorrado por proyecto</div>
+      </div>
+      <div class="sh-s">Horas anuales del portafolio actual. La próxima ola suma ~30,000 h adicionales al implementarse.</div>
+    </div>
+
+    <div class="chart-wrap">
+      <div class="chart-head">
+        <div class="chart-t">Horas / año liberadas</div>
+        <div class="chart-leg">
+          <div class="leg"><div class="leg-d red"></div>En producción</div>
+          <div class="leg"><div class="leg-d gold"></div>Casi listo</div>
+          <div class="leg"><div class="leg-d gray"></div>Pipeline</div>
+        </div>
+      </div>
+
+      <div class="bars">
+        <div class="bar-row" onclick="scrollToCard('card-contributors')">
+          <div class="bar-l">Contributors Regional</div>
+          <div class="bar-track"><div class="bar-f gray" style="width:100%">Pipeline</div></div>
+          <div class="bar-v muted">~11,000 h</div>
+        </div>
+        <div class="bar-row" onclick="scrollToCard('card-brandvoice')">
+          <div class="bar-l">Brand Voice Generator</div>
+          <div class="bar-track"><div class="bar-f red" style="width:35%">Activo · solo RD</div></div>
+          <div class="bar-v">~3,800 h</div>
+        </div>
+        <div class="bar-row" onclick="scrollToCard('card-editorial')">
+          <div class="bar-l">Generador Editorial</div>
+          <div class="bar-track"><div class="bar-f gold" style="width:26%">Listo sin lanzar</div></div>
+          <div class="bar-v">~2,800 h</div>
+        </div>
+        <div class="bar-row" onclick="scrollToCard('card-pipeline-arte')">
+          <div class="bar-l">Pipeline → Dir. Arte</div>
+          <div class="bar-track"><div class="bar-f gray" style="width:22%">Pipeline</div></div>
+          <div class="bar-v muted">~2,400 h</div>
+        </div>
+        <div class="bar-row" onclick="scrollToCard('card-checker-pre')">
+          <div class="bar-l">Checker Pre-Diseño</div>
+          <div class="bar-track"><div class="bar-f gold" style="width:17%">Casi listo</div></div>
+          <div class="bar-v">~1,800 h</div>
+        </div>
+        <div class="bar-row" onclick="scrollToCard('card-ads')">
+          <div class="bar-l">Ads Automation Suite</div>
+          <div class="bar-track"><div class="bar-f red" style="width:13%">Activo · MX · ~0.7 FTE</div></div>
+          <div class="bar-v">~1,440 h</div>
+        </div>
+        <div class="bar-row" onclick="scrollToCard('card-checker-pdf')">
+          <div class="bar-l">AI Checker (PDF)</div>
+          <div class="bar-track"><div class="bar-f red" style="width:13%">Activo · CL+PE</div></div>
+          <div class="bar-v">~1,400 h</div>
+        </div>
+        <div class="bar-row" onclick="scrollToCard('card-micrositios')">
+          <div class="bar-l">Micrositios IA</div>
+          <div class="bar-track"><div class="bar-f gold" style="width:9%">Fase 1 activa</div></div>
+          <div class="bar-v">~1,000 h</div>
+        </div>
+        <div class="bar-row" onclick="scrollToCard('card-supermetrics')">
+          <div class="bar-l">Supermetrics + MCP</div>
+          <div class="bar-track"><div class="bar-f gray" style="width:9%">Pipeline</div></div>
+          <div class="bar-v muted">~1,000 h</div>
+        </div>
+      </div>
+
+      <div class="chart-foot">
+        <div class="cf-item">
+          <div class="cf-l-s">Portafolio actual al escalar</div>
+          <div class="cf-v-s green">~26,000 h</div>
+          <div class="cf-s-s">Si se aprueban los 4 en pipeline + el que está casi listo. ~13 FTE/año.</div>
+        </div>
+        <div class="cf-item">
+          <div class="cf-l-s">+ Próxima ola (12 proyectos)</div>
+          <div class="cf-v-s">~9,000 h</div>
+          <div class="cf-s-s">Potencial adicional al implementar lo identificado.</div>
+        </div>
+        <div class="cf-item">
+          <div class="cf-l-s">Total al escalar todo</div>
+          <div class="cf-v-s red">~17 FTE</div>
+          <div class="cf-s-s">Equivalente a 17 personas full-time / año liberadas.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROADMAP -->
+  <section class="section">
+    <div class="sh">
+      <div class="sh-l">
+        <div class="sh-num">03</div>
+        <div class="sh-t">Roadmap propuesto</div>
+      </div>
+      <div class="sh-s">Cómo se ordena el portafolio en los próximos cuatro trimestres si dirección aprueba.</div>
+    </div>
+
+    <div class="timeline">
+      <div class="tl-grid">
+        <div class="tl-col">
+          <div class="tl-q">Q3 2026</div>
+          <div class="tl-q-s">Consolidar lo activo + quick wins</div>
+          <div class="tl-items">
+            <div class="tl-item dev">
+              <div class="tl-item-t">Checker Pre-Diseño</div>
+              <div class="tl-item-s">Liberar a producción</div>
+            </div>
+            <div class="tl-item dev">
+              <div class="tl-item-t">Generador Editorial</div>
+              <div class="tl-item-s">Lanzamiento + onboarding</div>
+            </div>
+            <div class="tl-item live">
+              <div class="tl-item-t">Brand Voice</div>
+              <div class="tl-item-s">Onboarding al resto de países</div>
+            </div>
+            <div class="tl-item pipe">
+              <div class="tl-item-t">Multiplicador de formato</div>
+              <div class="tl-item-s">Quick win editorial</div>
+            </div>
+          </div>
+        </div>
+        <div class="tl-col">
+          <div class="tl-q">Q4 2026</div>
+          <div class="tl-q-s">Cerrar el loop editorial + comercial</div>
+          <div class="tl-items">
+            <div class="tl-item pipe">
+              <div class="tl-item-t">Pipeline → Dir. Arte</div>
+              <div class="tl-item-s">Reemplazar handoff por mail</div>
+            </div>
+            <div class="tl-item pipe">
+              <div class="tl-item-t">Sales AI Suite</div>
+              <div class="tl-item-s">Chatbot + propuestas</div>
+            </div>
+            <div class="tl-item pipe">
+              <div class="tl-item-t">Supermetrics + MCP</div>
+              <div class="tl-item-s">Aprobar y conectar</div>
+            </div>
+            <div class="tl-item pipe">
+              <div class="tl-item-t">Micrositios IA Fase 2</div>
+              <div class="tl-item-s">MCP Figma → producción</div>
+            </div>
+          </div>
+        </div>
+        <div class="tl-col">
+          <div class="tl-q">Q1 2027</div>
+          <div class="tl-q-s">Audiovisual + audiencia</div>
+          <div class="tl-items">
+            <div class="tl-item pipe">
+              <div class="tl-item-t">F+ Snack Machine</div>
+              <div class="tl-item-s">Multiplicar contenido F+</div>
+            </div>
+            <div class="tl-item pipe">
+              <div class="tl-item-t">Chatbot Editorial sitio</div>
+              <div class="tl-item-s">"Preguntale a Forbes"</div>
+            </div>
+            <div class="tl-item pipe">
+              <div class="tl-item-t">Contributors Regional</div>
+              <div class="tl-item-s">Discovery + alineación</div>
+            </div>
+            <div class="tl-item live">
+              <div class="tl-item-t">Ads Automation</div>
+              <div class="tl-item-s">Replicar a CO y CL</div>
+            </div>
+          </div>
+        </div>
+        <div class="tl-col">
+          <div class="tl-q">Q2 2027</div>
+          <div class="tl-q-s">Unificar la región</div>
+          <div class="tl-items">
+            <div class="tl-item pipe">
+              <div class="tl-item-t">Contributors Regional</div>
+              <div class="tl-item-s">Lanzamiento beta</div>
+            </div>
+            <div class="tl-item pipe">
+              <div class="tl-item-t">Detector Viral</div>
+              <div class="tl-item-s">Si se aprueba squad técnico</div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-item-t">Resto de quick wins</div>
+              <div class="tl-item-s">Plagio, Prensa, Resumen, Monitor</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRÓXIMOS PASOS / COLONIZACIÓN -->
+  <section class="next">
+    <div class="next-h">
+      <div class="next-eyebrow">Próximos pasos · La conversación que necesitamos</div>
+      <h2 class="next-t">La tecnología <em>casi está.</em> Lo que falta es la colonización interna.</h2>
+      <p class="next-s">
+        Construir las herramientas fue la parte fácil. Lo difícil viene ahora: lograr que cada redacción, cada comercial y cada operación de los seis países <strong style="color:var(--white)">adopte estas herramientas como parte de su rutina diaria</strong>. Esto no es un problema técnico. Es un problema de cambio organizacional y necesitamos decisión de dirección.
+      </p>
+    </div>
+
+    <div class="next-grid">
+
+      <div class="next-card">
+        <div class="nc-num">01</div>
+        <div class="nc-t">Definir qué aristas atacamos primero</div>
+        <p class="nc-d">No podemos liberar todo a la vez. Necesitamos consenso de dirección sobre qué área lidera el cambio.</p>
+        <div class="nc-list">
+          <div class="nc-li">¿Empezamos por editorial, comercial u operaciones?</div>
+          <div class="nc-li">¿Qué edición piloto absorbe el cambio primero?</div>
+          <div class="nc-li">¿Qué proyecto del pipeline desbloquea más valor?</div>
+        </div>
+      </div>
+
+      <div class="next-card">
+        <div class="nc-num">02</div>
+        <div class="nc-t">Estructurar la "colonización" regional</div>
+        <p class="nc-d">Pasar de un PM solo a un modelo distribuido que escale el cambio sin diluirlo.</p>
+        <div class="nc-list">
+          <div class="nc-li">Identificar un champion de IA por edición</div>
+          <div class="nc-li">Capacitaciones obligatorias por área</div>
+          <div class="nc-li">Métricas de adopción visibles para todos</div>
+          <div class="nc-li">Rituales mensuales de revisión regional</div>
+        </div>
+      </div>
+
+      <div class="next-card">
+        <div class="nc-num">03</div>
+        <div class="nc-t">Habilitar el cambio cultural</div>
+        <p class="nc-d">El equipo necesita entender que la IA <em>no reemplaza</em>, libera tiempo para el trabajo de mayor valor.</p>
+        <div class="nc-list">
+          <div class="nc-li">Comunicación interna clara desde dirección</div>
+          <div class="nc-li">Casos de éxito visibles cada mes</div>
+          <div class="nc-li">Espacio seguro para iterar y errar</div>
+          <div class="nc-li">Métricas de tiempo liberado, no de "tareas hechas"</div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="ask-box">
+      <div class="ask-l">Lo que pedimos a dirección hoy</div>
+      <div class="ask-t">Tres decisiones que definen los próximos seis meses</div>
+      <div class="ask-grid">
+        <div class="ask-item">
+          <div class="ask-q">Prioridad estratégica</div>
+          <div class="ask-a">¿Cuál de los 4 proyectos del pipeline arrancamos primero?</div>
+        </div>
+        <div class="ask-item">
+          <div class="ask-q">Recursos</div>
+          <div class="ask-a">¿Sumamos squad dedicado o seguimos con modelo de 1 PM solo?</div>
+        </div>
+        <div class="ask-item">
+          <div class="ask-q">Mandato regional</div>
+          <div class="ask-a">¿Dirección respalda formalmente la adopción cross-edición?</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="foot">
+    <div class="foot-l">Forbes Región · Portafolio IA · Confidencial</div>
+    <div class="foot-r">"Lo difícil no es construir las herramientas. Lo difícil es lograr que toda la región las use."</div>
+  </div>
+
+</div>
+
+<!-- MODAL -->
+<div class="modal-bg" id="modal" onclick="if(event.target===this)closeModal()">
+  <div class="modal">
+    <div class="modal-h">
+      <div>
+        <div class="modal-tag" id="modal-tag">Cálculo</div>
+        <div class="modal-t" id="modal-t">Título</div>
+      </div>
+      <button class="modal-close" onclick="closeModal()">×</button>
+    </div>
+    <div class="modal-b" id="modal-b"></div>
+  </div>
+</div>
+
+<script>
+// FUNCIÓN PARA MOVER CARDS A SUS ACORDEONES SEGÚN data-area
+function distributeCards(){
+  const pool=document.getElementById('cards-pool');
+  if(!pool)return;
+  const cards=pool.querySelectorAll('.card');
+  cards.forEach(card=>{
+    const area=card.dataset.area;
+    const target=document.querySelector(`.grid[data-target="${area}"]`);
+    if(target)target.appendChild(card);
+  });
+  pool.remove();
+}
+
+// TOGGLE ACORDEONES
+function toggleCat(head){
+  const group=head.parentElement;
+  group.classList.toggle('open');
+}
+
+// FILTROS
+document.querySelectorAll('.fbtn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.fbtn').forEach(b=>b.classList.remove('on'));
+    btn.classList.add('on');
+    const f=btn.dataset.filter;
+    document.querySelectorAll('.card').forEach(card=>{
+      if(f==='all'){card.classList.remove('hidden');return}
+      const status=card.dataset.status;
+      const match=(f==='prod'&&status==='prod')||(f==='dev'&&status==='dev')||(f==='pipe'&&status==='pipe');
+      card.classList.toggle('hidden',!match);
+    });
+    // Si no es 'all', abrir las categorías que tengan al menos una card visible
+    if(f!=='all'){
+      document.querySelectorAll('.cat-group').forEach(group=>{
+        const visibleCards=group.querySelectorAll('.card:not(.hidden)');
+        if(visibleCards.length>0)group.classList.add('open');
+        else group.classList.remove('open');
+      });
+    }
+    // Actualizar contadores visibles en cada categoría
+    updateCatCounts();
+  });
+});
+
+function updateCatCounts(){
+  ['editorial','comercial','ops'].forEach(area=>{
+    const target=document.querySelector(`.grid[data-target="${area}"]`);
+    if(!target)return;
+    const visibles=target.querySelectorAll('.card:not(.hidden)').length;
+    const totalEl=document.getElementById(area==='editorial'?'cat-ed-count':area==='comercial'?'cat-co-count':'cat-op-count');
+    if(totalEl){
+      // Si hay filtro activo, mostrar visibles, sino el total
+      const activeFilter=document.querySelector('.fbtn.on').dataset.filter;
+      if(activeFilter==='all'){
+        const totals={editorial:12,comercial:5,ops:4};
+        totalEl.textContent=totals[area];
+      }else{
+        totalEl.textContent=visibles;
+      }
+    }
+  });
+}
+
+// SCROLL TO CARD desde el gráfico
+function scrollToCard(id){
+  const card=document.getElementById(id);
+  if(!card)return;
+  // Si hay filtro activo que oculta la card, resetear a 'all'
+  if(card.classList.contains('hidden')){
+    document.querySelectorAll('.fbtn').forEach(b=>b.classList.remove('on'));
+    document.querySelector('.fbtn[data-filter="all"]').classList.add('on');
+    document.querySelectorAll('.card').forEach(c=>c.classList.remove('hidden'));
+    updateCatCounts();
+  }
+  // Abrir la categoría que contiene la card
+  const group=card.closest('.cat-group');
+  if(group)group.classList.add('open');
+  // Pequeño delay para que la animación de abrir termine antes del scroll
+  setTimeout(()=>{
+    card.scrollIntoView({behavior:'smooth',block:'center'});
+    card.classList.remove('flash');
+    void card.offsetWidth;
+    card.classList.add('flash');
+  },300);
+}
+
+// ANIMATE BARS
+const obs=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      e.target.querySelectorAll('.bar-f').forEach((bar,i)=>{
+        const w=bar.style.width;bar.style.width='0%';
+        setTimeout(()=>bar.style.width=w,100+i*80);
+      });
+      obs.unobserve(e.target);
+    }
+  });
+},{threshold:.2});
+document.querySelectorAll('.bars').forEach(b=>obs.observe(b));
+
+// HELPER PARA WORKFLOWS GRANDES EN MODAL
+function wfBig(nodes){
+  const flow=nodes.map((n,i)=>{
+    const arrow=i<nodes.length-1?`<div class="wf-big-arrow">→</div>`:'';
+    return `<div class="wf-big-node"><div class="wf-big-node-ico ${n.type}">${n.ico}</div><div class="wf-big-node-l">${n.label}</div><div class="wf-big-node-s">${n.sub||''}</div></div>${arrow}`;
+  }).join('');
+  return `<div class="wf-big"><div class="wf-big-flow">${flow}</div><div class="wf-big-legend"><div class="wf-leg"><div class="wf-leg-d start"></div>Inicio</div><div class="wf-leg"><div class="wf-leg-d agent"></div>Agente IA</div><div class="wf-leg"><div class="wf-leg-d human"></div>Human-in-the-loop</div><div class="wf-leg"><div class="wf-leg-d end"></div>Output final</div></div></div>`;
+}
+
+// MODALES DE CÁLCULO Y WORKFLOWS
+const calcs={
+  'calc-total-potencial':{
+    tag:'Cálculo del potencial total al escalar',
+    title:'¿De dónde salen las ~35,000 horas?',
+    body:`<div class="calc-step"><div class="calc-step-n">1</div><div class="calc-step-c"><div class="calc-label">Portafolio actual (9 proyectos) escalado</div><div class="calc-value">Contributors (<span class="num">~11,000 h</span>) + Brand Voice region completa (<span class="num">~3,800 h</span>) + Editorial lanzado (<span class="num">~2,800 h</span>) + Dir. Arte (<span class="num">~2,400 h</span>) + Pre-Diseño (<span class="num">~1,800 h</span>) + Ads (<span class="num">~1,440 h</span>) + Checker PDF (<span class="num">~1,400 h</span>) + Micrositios (<span class="num">~1,000 h</span>) + Supermetrics (<span class="num">~1,000 h</span>) = <span class="num">~26,000 h</span></div></div></div>
+    <div class="calc-step"><div class="calc-step-n">2</div><div class="calc-step-c"><div class="calc-label">Próxima ola (12 proyectos)</div><div class="calc-value">Sales AI Suite, F+ Snack Machine, Multiplicador, Research, Reportes, Procesador Prensa, Chatbot Editorial, Resumen Notas, Asistente Ventas, Monitor Menciones, Detector Plagio, Detector Viral = <span class="num">~9,000 h</span> adicionales en horas operativas.</div></div></div>
+    <div class="calc-step"><div class="calc-step-n">3</div><div class="calc-step-c"><div class="calc-label">Total</div><div class="calc-value">26,000 + 9,000 = <span class="num">~35,000 h/año</span></div></div></div>
+    <div class="calc-final"><div class="cf-l">Equivalente en FTE</div><div class="cf-v">~17 FTE</div><div class="cf-d">17 personas dedicadas full-time durante un año. Equivalente USD ~875K como referencia (tarifa USD 25/h).</div></div>
+    <div class="assumptions"><strong>Supuestos del cálculo</strong>FTE = 2,000 horas/año. Adopción real en mínimo 4 países. Requiere squad técnico para Detector Viral. Estimación conservadora.</div>`
+  },
+  'calc-sales-tiempo':{
+    tag:'Sales AI Suite · Tiempo por propuesta',
+    title:'¿De dónde sale el −70%?',
+    body:`<div class="calc-step"><div class="calc-step-n">1</div><div class="calc-step-c"><div class="calc-label">Tiempo manual hoy</div><div class="calc-value">Una propuesta comercial Forbes promedio toma <span class="num">~6 horas</span> entre brief, casos similares, pricing, formato y envío.</div></div></div>
+    <div class="calc-step"><div class="calc-step-n">2</div><div class="calc-step-c"><div class="calc-label">Con Sales AI Suite</div><div class="calc-value">El sistema genera el borrador completo en minutos. Comercial valida y ajusta en <span class="num">~2 horas</span>.</div></div></div>
+    <div class="calc-step"><div class="calc-step-n">3</div><div class="calc-step-c"><div class="calc-label">Cálculo</div><div class="calc-value">(6 − 2) / 6 ≈ <span class="num">−70%</span> de tiempo por propuesta.</div></div></div>
+    <div class="calc-final"><div class="cf-l">Reducción de tiempo</div><div class="cf-v">−70%</div><div class="cf-d">El comercial siempre tiene la palabra final. La IA genera el borrador y propone pricing.</div></div>
+    <div class="assumptions"><strong>Supuestos del cálculo</strong>Propuesta promedio media. Casos especiales pueden llevar más. Validar con primer piloto.</div>`
+  },
+  'calc-sales-impacto':{
+    tag:'Sales AI Suite · Tiempo liberado',
+    title:'¿De dónde salen las ~80 horas/mes?',
+    body:`<div class="calc-step"><div class="calc-step-n">1</div><div class="calc-step-c"><div class="calc-label">Volumen regional de propuestas</div><div class="calc-value">Estimado: <span class="num">~20 propuestas/mes</span> en toda la región.</div></div></div>
+    <div class="calc-step"><div class="calc-step-n">2</div><div class="calc-step-c"><div class="calc-label">Horas ahorradas</div><div class="calc-value">20 × 4 horas ahorradas = <span class="num">80 h/mes</span> = <span class="num">~960 h/año</span></div></div></div>
+    <div class="calc-step"><div class="calc-step-n">3</div><div class="calc-step-c"><div class="calc-label">Bonus: leads adicionales del chatbot</div><div class="calc-value">El chatbot capta leads que hoy se pierden por no responder a tiempo. Estimado: <span class="num">+30% leads cualificados</span> adicionales.</div></div></div>
+    <div class="calc-final"><div class="cf-l">Tiempo liberado al mes</div><div class="cf-v">~80 h</div><div class="cf-d">Equivalente USD ~24K en horas anuales + revenue incremental por mejor conversión.</div></div>
+    <div class="assumptions"><strong>Supuestos del cálculo</strong>Volumen estimado regional. Validar con datos del equipo comercial.</div>`
+  },
+  // ============ WORKFLOWS ============
+  'wf-brandvoice':{tag:'Workflow · Brand Voice Generator',title:'4 agentes IA en cadena para branded content',body:wfBig([
+    {ico:'📋',type:'start',label:'Brief del cliente',sub:'Objetivos, target, tono'},
+    {ico:'🎯',type:'agent',label:'Estratega',sub:'Define ángulo y estructura'},
+    {ico:'✍️',type:'agent',label:'Redactor',sub:'Escribe con estilo Forbes'},
+    {ico:'📝',type:'agent',label:'Editor',sub:'Pulido editorial'},
+    {ico:'🔎',type:'agent',label:'SEO',sub:'Optimiza keywords y meta'},
+    {ico:'📄',type:'end',label:'Nota lista',sub:'Para revisión humana final'}
+  ])},
+  'wf-editorial':{tag:'Workflow · Generador Editorial',title:'5 agentes para asistir al periodista',body:wfBig([
+    {ico:'📋',type:'start',label:'Brief / Agencia',sub:'Tema o nota base'},
+    {ico:'🔍',type:'agent',label:'Analista',sub:'Investiga contexto'},
+    {ico:'🏗️',type:'agent',label:'Estructurador',sub:'Arma esqueleto'},
+    {ico:'✍️',type:'agent',label:'Redactor',sub:'Primera versión'},
+    {ico:'📝',type:'agent',label:'Editor',sub:'Tono y claridad'},
+    {ico:'📄',type:'end',label:'Borrador',sub:'Para el periodista'}
+  ])},
+  'wf-checker-pdf':{tag:'Workflow · AI Checker PDF',title:'Segundo par de ojos para correctores',body:wfBig([
+    {ico:'📑',type:'start',label:'PDF diagramado',sub:'Listo para imprimir'},
+    {ico:'🔍',type:'agent',label:'Detector erratas',sub:'Typos y errores'},
+    {ico:'📐',type:'agent',label:'Validador estilo',sub:'Consistencia Forbes'},
+    {ico:'📋',type:'end',label:'Reporte',sub:'Para corrector humano'}
+  ])},
+  'wf-ads':{tag:'Workflow · Ads Automation Suite',title:'Suite de 9 workflows para pauta digital',body:wfBig([
+    {ico:'📝',type:'start',label:'Solicitud',sub:'Comercial pide pauta'},
+    {ico:'📊',type:'process',label:'Trello + Sheet',sub:'Registro automático'},
+    {ico:'📧',type:'process',label:'Notificaciones',sub:'7 estados por status'},
+    {ico:'💰',type:'process',label:'Facturas Meta',sub:'Procesa y audita'},
+    {ico:'📈',type:'end',label:'Dashboard',sub:'Diario + quincenal'}
+  ])},
+  'wf-checker-pre':{tag:'Workflow · Checker Pre-Diseño',title:'Corrección antes del diseño final',body:wfBig([
+    {ico:'📄',type:'start',label:'Texto crudo',sub:'docx, doc, md, rtf'},
+    {ico:'🔍',type:'agent',label:'Corrector',sub:'GPT-5 mini'},
+    {ico:'💬',type:'agent',label:'Anotador',sub:'Comentarios anclados'},
+    {ico:'🖥️',type:'process',label:'HTML editable',sub:'Revisión humana'},
+    {ico:'🎨',type:'end',label:'A Dir. Arte',sub:'Export directo'}
+  ])},
+  'wf-arte':{tag:'Workflow · Pipeline → Dir. Arte',title:'Reemplaza el handoff por mail',body:wfBig([
+    {ico:'✓',type:'start',label:'Texto aprobado',sub:'Sale del generador'},
+    {ico:'🎨',type:'agent',label:'Maquetador IA',sub:'Aplica plantilla base'},
+    {ico:'📐',type:'process',label:'Plantilla',sub:'Sección + formato'},
+    {ico:'🎨',type:'end',label:'Dir. Arte',sub:'Ajustes finales'}
+  ])},
+  'wf-supermetrics':{tag:'Workflow · Supermetrics + MCP',title:'Data en lenguaje natural',body:wfBig([
+    {ico:'💬',type:'start',label:'Pregunta',sub:'Lenguaje natural'},
+    {ico:'🧠',type:'agent',label:'MCP',sub:'Interpreta consulta'},
+    {ico:'📊',type:'process',label:'Supermetrics',sub:'5 plataformas'},
+    {ico:'📈',type:'end',label:'Respuesta',sub:'Insights + datos'}
+  ])},
+  'wf-contributors':{tag:'Workflow · Contributors Regional',title:'Una nota → toda la región',body:wfBig([
+    {ico:'✍️',type:'start',label:'Sube nota',sub:'Una sola vez'},
+    {ico:'🌐',type:'agent',label:'Adaptador',sub:'Localiza por país'},
+    {ico:'✅',type:'human',label:'Aprob. local',sub:'Editor jefe edición'},
+    {ico:'🌎',type:'end',label:'Publica',sub:'6 países simultáneo'}
+  ])},
+  'wf-micrositios':{tag:'Workflow · Micrositios IA',title:'Figma → MCP → Código → Producción',body:wfBig([
+    {ico:'📋',type:'start',label:'Brief cliente',sub:'Brand Voice'},
+    {ico:'🎨',type:'agent',label:'Figma con IA',sub:'Fase 1 · activa'},
+    {ico:'🔗',type:'agent',label:'MCP extractor',sub:'Fase 2 · próximo'},
+    {ico:'💻',type:'agent',label:'Código generado',sub:'A producción'},
+    {ico:'👤',type:'human',label:'QA humano',sub:'Ajustes finales'},
+    {ico:'🚀',type:'end',label:'Live',sub:'Producción'}
+  ])},
+  'wf-sales-suite':{tag:'Workflow · Sales AI Suite',title:'Dos puntos de entrada, un solo motor',body:wfBig([
+    {ico:'👤',type:'start',label:'Lead o Brief',sub:'Chatbot o form interno'},
+    {ico:'💬',type:'agent',label:'Indagación IA',sub:'Objetivos + target'},
+    {ico:'📚',type:'agent',label:'Casos + Pricing',sub:'Histórico Forbes'},
+    {ico:'📋',type:'agent',label:'Propuesta IA',sub:'Borrador completo'},
+    {ico:'👤',type:'human',label:'Comercial',sub:'Aprueba o ajusta'},
+    {ico:'📑',type:'end',label:'Propuesta final',sub:'Envío al cliente'}
+  ])},
+  'wf-bot-editorial':{tag:'Workflow · Chatbot Editorial',title:'Preguntale a Forbes',body:wfBig([
+    {ico:'💬',type:'start',label:'Usuario pregunta',sub:'En el sitio'},
+    {ico:'📚',type:'process',label:'Archivo Forbes',sub:'Base vectorial RAG'},
+    {ico:'🧠',type:'agent',label:'IA responde',sub:'Solo con fuentes Forbes'},
+    {ico:'📰',type:'end',label:'Respuesta + notas',sub:'Links a archivo'}
+  ])},
+  'wf-fplus':{tag:'Workflow · F+ Snack Machine',title:'Hero content → 10-15 snacks',body:wfBig([
+    {ico:'🎥',type:'start',label:'Hero F+',sub:'Episodio largo'},
+    {ico:'✂️',type:'agent',label:'Cortes IA',sub:'Detecta momentos top'},
+    {ico:'📝',type:'agent',label:'Captions',sub:'Por idioma y plataforma'},
+    {ico:'💬',type:'agent',label:'Copys',sub:'Adaptados al canal'},
+    {ico:'📱',type:'end',label:'Publica',sub:'IG, TT, YT, X'}
+  ])},
+  'wf-multiplicador':{tag:'Workflow · Multiplicador de Formato',title:'1 nota → 5 piezas',body:wfBig([
+    {ico:'📄',type:'start',label:'Nota larga',sub:'Editorial'},
+    {ico:'🐦',type:'agent',label:'Hilo X',sub:'8-12 tweets'},
+    {ico:'📸',type:'agent',label:'Carrusel IG',sub:'10 slides'},
+    {ico:'💼',type:'agent',label:'Post LinkedIn',sub:'Tono ejecutivo'},
+    {ico:'🔔',type:'end',label:'Push app',sub:'Notificación'}
+  ])},
+  'wf-research':{tag:'Workflow · Asistente Research',title:'Brief de investigación en minutos',body:wfBig([
+    {ico:'📝',type:'start',label:'Tema',sub:'Periodista pide'},
+    {ico:'📚',type:'agent',label:'Archivo Forbes',sub:'Antecedentes propios'},
+    {ico:'🌐',type:'agent',label:'Web search',sub:'Fuentes externas'},
+    {ico:'🧠',type:'agent',label:'Síntesis',sub:'Datos + ángulos'},
+    {ico:'📋',type:'end',label:'Brief listo',sub:'Para escribir'}
+  ])},
+  'wf-viralidad':{tag:'Workflow · Detector de Viralidad',title:'Modelo predictivo (requiere data science)',body:wfBig([
+    {ico:'📰',type:'start',label:'Feed diario',sub:'Notas por publicar'},
+    {ico:'📊',type:'process',label:'Histórico performance',sub:'Años de data'},
+    {ico:'🤖',type:'agent',label:'Modelo ML',sub:'Predice CTR + engagement'},
+    {ico:'⭐',type:'end',label:'Ranking',sub:'Prioriza promoción'}
+  ])},
+  'wf-asistente-ventas':{tag:'Workflow · Asistente de Ventas',title:'ChatGPT entrenado en Forbes',body:wfBig([
+    {ico:'💬',type:'start',label:'Vendedor pregunta',sub:'En reunión o chat'},
+    {ico:'📚',type:'process',label:'Base RAG Forbes',sub:'Inventario + casos'},
+    {ico:'🧠',type:'agent',label:'Síntesis IA',sub:'Respuesta contextual'},
+    {ico:'💡',type:'end',label:'Respuesta',sub:'En segundos'}
+  ])},
+  'wf-reportes':{tag:'Workflow · Reportes Post-Campaña',title:'Auto-genera al cerrar campaña',body:wfBig([
+    {ico:'✅',type:'start',label:'Cierre campaña',sub:'Trigger automático'},
+    {ico:'📊',type:'process',label:'Métricas',sub:'Engagement + alcance'},
+    {ico:'📝',type:'agent',label:'Narrativa',sub:'Contexto editorial'},
+    {ico:'💡',type:'agent',label:'Recomendación',sub:'Para próxima campaña'},
+    {ico:'📄',type:'end',label:'Reporte cliente',sub:'PDF / Google Doc'}
+  ])},
+  'wf-resumen':{tag:'Workflow · Resumen de Notas',title:'3 puntos clave en 30 segundos',body:wfBig([
+    {ico:'👆',type:'start',label:'Lector hace click',sub:'En "resumen IA"'},
+    {ico:'🧠',type:'agent',label:'IA procesa',sub:'Nota completa'},
+    {ico:'📋',type:'end',label:'3 puntos',sub:'En 30 segundos'}
+  ])},
+  'wf-prensa':{tag:'Workflow · Procesador de Prensa',title:'50 notas/día filtradas a 5',body:wfBig([
+    {ico:'📧',type:'start',label:'Inbox prensa',sub:'50+ mails/día'},
+    {ico:'🎯',type:'agent',label:'Clasificador',sub:'Sección + relevancia'},
+    {ico:'⭐',type:'agent',label:'Ranking',sub:'Score de potencial'},
+    {ico:'📋',type:'end',label:'Bandeja top',sub:'Solo lo importante'}
+  ])},
+  'wf-monitor':{tag:'Workflow · Monitor de Menciones',title:'Alerta proactiva de menciones',body:wfBig([
+    {ico:'🌐',type:'start',label:'Redes + Web',sub:'Monitoreo continuo'},
+    {ico:'🔍',type:'agent',label:'Rastreador',sub:'Detecta menciones'},
+    {ico:'⚠️',type:'agent',label:'Sentimiento',sub:'Positivo / negativo'},
+    {ico:'🚨',type:'end',label:'Alerta',sub:'Email o Slack'}
+  ])},
+  'wf-plagio':{tag:'Workflow · Detector de Plagio',title:'Filtro antes de publicar',body:wfBig([
+    {ico:'📄',type:'start',label:'Nota lista',sub:'Antes de publicar'},
+    {ico:'🔍',type:'agent',label:'Comparación',sub:'Vs fuentes externas'},
+    {ico:'📊',type:'agent',label:'Score originalidad',sub:'% único'},
+    {ico:'✅',type:'end',label:'OK o alerta',sub:'Verde / amarillo / rojo'}
+  ])},
+  'calc-bv-eficiencia':{
+    tag:'Brand Voice · Eficiencia',
+    title:'¿De dónde sale el 75% de ahorro por nota?',
+    body:`<div class="calc-step"><div class="calc-step-n">1</div><div class="calc-step-c"><div class="calc-label">Tiempo manual histórico</div><div class="calc-value">Una nota de branded content tradicional toma <span class="num">~8 horas</span> entre brief, redacción, edición, optimización SEO y revisión.</div></div></div>
+    <div class="calc-step"><div class="calc-step-n">2</div><div class="calc-step-c"><div class="calc-label">Tiempo con el generador</div><div class="calc-value">Con los 4 agentes en cadena, una nota lista para revisión humana final toma <span class="num">~2 horas</span> (1.5h generación + 0.5h revisión).</div></div></div>
+    <div class="calc-step"><div class="calc-step-n">3</div><div class="calc-step-c"><div class="calc-label">Cálculo</div><div class="calc-value">(8h − 2h) / 8h = <span class="num">75%</span> de ahorro por nota.</div></div></div>
+    <div class="calc-final"><div class="cf-l">Eficiencia por nota</div><div class="cf-v">75%</div><div class="cf-d">El editor humano siempre tiene la palabra final. La IA genera el borrador y el SEO.</div></div>
+    <div class="assumptions"><strong>Supuestos del cálculo</strong>Nota promedio de 800 palabras. Incluye SEO. Comparable a benchmarks de industria editorial Latam.</div>`
+  },
+  'calc-bv-ahorro':{
+    tag:'Brand Voice · Ahorro anual',
+    title:'¿De dónde salen los USD 95K?',
+    body:`<div class="calc-step"><div class="calc-step-n">1</div><div class="calc-step-c"><div class="calc-label">Volumen estimado regional</div><div class="calc-value">~6 países × 10 notas branded promedio/mes = <span class="num">60 notas/mes</span> × 12 meses = <span class="num">720 notas/año</span></div></div></div>
+    <div class="calc-step"><div class="calc-step-n">2</div><div class="calc-step-c"><div class="calc-label">Horas ahorradas</div><div class="calc-value">720 notas × 6h ahorradas por nota = <span class="num">4,320 horas/año</span></div></div></div>
+    <div class="calc-step"><div class="calc-step-n">3</div><div class="calc-step-c"><div class="calc-label">Conversión a USD</div><div class="calc-value">4,320 horas × USD 25/h = <span class="num">USD 108K</span>. Aplicamos castigo del 12% por curva de aprendizaje y notas que requieren revisión extra.</div></div></div>
+    <div class="calc-final"><div class="cf-l">Ahorro anual potencial</div><div class="cf-v">USD 95K</div><div class="cf-d">Si todos los países lo adoptan. Hoy solo está implementado en RD, capturando ~USD 16K.</div></div>
+    <div class="assumptions"><strong>Supuestos del cálculo</strong>Tarifa USD 25/h. 10 notas branded promedio por país por mes (puede ser más o menos según la edición). No incluye revenue incremental por mayor capacidad de venta.</div>`
+  },
+  'calc-ed-eficiencia':{
+    tag:'Generador Editorial · Eficiencia',
+    title:'¿De dónde sale el −65% de tiempo?',
+    body:`<div class="calc-step"><div class="calc-step-n">1</div><div class="calc-step-c"><div class="calc-label">Tiempo manual</div><div class="calc-value">Borrador inicial de una nota editorial: <span class="num">~3 horas</span> entre investigación, estructuración y primera versión.</div></div></div>
+    <div class="calc-step"><div class="calc-step-n">2</div><div class="calc-step-c"><div class="calc-label">Tiempo con el generador</div><div class="calc-value">Con los 5 agentes (Analista, Estructurador, Redactor, Editor, SEO), el borrador queda en <span class="num">~1 hora</span> incluyendo revisión del periodista.</div></div></div>
+    <div class="calc-step"><div class="calc-step-n">3</div><div class="calc-step-c"><div class="calc-label">Cálculo</div><div class="calc-value">(3h − 1h) / 3h = <span class="num">66.6%</span>, redondeado conservador a <span class="num">65%</span>.</div></div></div>
+    <div class="calc-final"><div class="cf-l">Reducción de tiempo</div><div class="cf-v">−65%</div><div class="cf-d">Solo aplica al borrador inicial. La nota final sigue requiriendo trabajo periodístico de fuentes y juicio editorial.</div></div>
+    <div class="assumptions"><strong>Supuestos del cálculo</strong>Aún sin uso real — son estimaciones proyectadas en base al funcionamiento del Brand Voice Generator y benchmarks similares.</div>`
+  },
+  'calc-ed-ahorro':{
+    tag:'Generador Editorial · Ahorro',
+    title:'¿De dónde sale USD 70K por edición?',
+    body:`<div class="calc-step"><div class="calc-step-n">1</div><div class="calc-step-c"><div class="calc-label">Volumen por edición</div><div class="calc-value">Una redacción promedio publica <span class="num">~250 notas/mes</span>. Asumimos que el 40% pasa por el generador = <span class="num">100 notas/mes</span>.</div></div></div>
+    <div class="calc-step"><div class="calc-step-n">2</div><div class="calc-step-c"><div class="calc-label">Horas ahorradas</div><div class="calc-value">100 notas × 2h ahorradas × 12 meses = <span class="num">2,400 horas/año</span></div></div></div>
+    <div class="calc-step"><div class="calc-step-n">3</div><div class="calc-step-c"><div class="calc-label">Conversión a USD</div><div class="calc-value">2,400 horas × USD 25/h = <span class="num">USD 60K</span>. Sumamos eficiencia indirecta (más capacidad de cobertura) = <span class="num">USD 70K</span>.</div></div></div>
+    <div class="calc-final"><div class="cf-l">Ahorro anual por edición</div><div class="cf-v">USD 70K</div><div class="cf-d">Escalable hasta 6x si las 6 ediciones lo adoptan. Hoy: USD 0 (sin uso real).</div></div>
+    <div class="assumptions"><strong>Supuestos del cálculo</strong>Producto aún no presentado a redacciones. Volumen y % de adopción estimados sobre benchmarks. Validar con cada edición.</div>`
+  },
+  'calc-pdf-eficiencia':{
+    tag:'AI Checker (PDF) · Eficiencia',
+    title:'¿De dónde sale +40% de errores detectados?',
+    body:`<div class="calc-step"><div class="calc-step-n">1</div><div class="calc-step-c"><div class="calc-label">Línea base humana</div><div class="calc-value">Un corrector experimentado detecta el <span class="num">~70%</span> de erratas y problemas tipográficos en una revisión final estándar.</div></div></div>
+    <div class="calc-step"><div class="calc-step-n">2</div><div class="calc-step-c"><div class="calc-label">Con el AI Checker</div><div class="calc-value">El proceso humano + IA detecta el <span class="num">~98%</span> de los errores. El AI funciona como segundo par de ojos infatigable.</div></div></div>
+    <div class="calc-step"><div class="calc-step-n">3</div><div class="calc-step-c"><div class="calc-label">Cálculo</div><div class="calc-value">(98% − 70%) / 70% = <span class="num">+40%</span> más errores detectados respecto al humano solo.</div></div></div>
+    <div class="calc-final"><div class="cf-l">Mejora detección</div><div class="cf-v">+40%</div><div class="cf-d">Reduce errores publicados, mejora calidad percibida y baja costo de fe de erratas.</div></div>
+    <div class="assumptions"><strong>Supuestos del cálculo</strong>Implementado en CL y PE. Métrica observada sobre muestra inicial. A validar con más volumen de uso.</div>`
+  },
+  'calc-pdf-ahorro':{
+    tag:'AI Checker (PDF) · Ahorro',
+    title:'¿De dónde salen los USD 35K?',
+    body:`<div class="calc-step"><div class="calc-step-n">1</div><div class="calc-step-c"><div class="calc-label">Horas-corrector liberadas</div><div class="calc-value">Cada PDF revisado libera ~30 min de corrector. CL y PE procesan <span class="num">~100 PDFs/mes cada uno</span>.</div></div></div>
+    <div class="calc-step"><div class="calc-step-n">2</div><div class="calc-step-c"><div class="calc-label">Cálculo de horas</div><div class="calc-value">2 países × 100 PDFs × 0.5h × 12 meses = <span class="num">1,200 horas/año</span></div></div></div>
+    <div class="calc-step"><div class="calc-step-n">3</div><div class="calc-step-c"><div class="calc-label">Conversión a USD</div><div class="calc-value">1,200 horas × USD 25/h = <span class="num">USD 30K</span>. Sumamos reducción de costo por errores publicados: <span class="num">USD 35K</span>.</div></div></div>
+    <div class="calc-final"><div class="cf-l">Ahorro anual</div><div class="cf-v">USD 35K</div><div class="cf-d">Solo CL y PE. Escalable a las otras 4 ediciones.</div></div>
+    <div class="assumptions"><strong>Supuestos del cálculo</strong>Volumen mensual estimado por edición. Tarifa USD 25/h. Incluye reducción de costos por correcciones tardías.</div>`
+  },
+  'calc-ads-eficiencia':{
+    tag:'Ads Automation · Eficiencia',
+    title:'¿De dónde salen las ~120 horas/mes?',
+    body:`<div class="calc-step"><div class="calc-step-n">1</div><div class="calc-step-c"><div class="calc-label">Procesos automatizados</div><div class="calc-value">9 workflows que antes se hacían manual: solicitud, ciclo de vida, dashboards, notificaciones, facturas Meta, auditoría cruzada.</div></div></div>
+    <div class="calc-step"><div class="calc-step-n">2</div><div class="calc-step-c"><div class="calc-label">Detalle del ahorro</div><div class="calc-value">Dashboards manuales: ~30h/mes. Procesamiento de facturas Meta: ~25h. Notificaciones por status: ~20h. Resto de operación: ~45h. Total: <span class="num">~120h/mes</span>.</div></div></div>
+    <div class="calc-step"><div class="calc-step-n">3</div><div class="calc-step-c"><div class="calc-label">Equivalencia</div><div class="calc-value">120h/mes ≈ <span class="num">medio FTE</span> liberado para tareas de mayor valor.</div></div></div>
+    <div class="calc-final"><div class="cf-l">Horas mensuales ahorradas</div><div class="cf-v">~120 h</div><div class="cf-d">Sostenible por estar todo en producción real. Validable con el log de ejecuciones de n8n.</div></div>
+    <div class="assumptions"><strong>Supuestos del cálculo</strong>Validable con datos reales de uso del sistema. Hoy solo en MX. Escalable a CO, CL, PE.</div>`
+  },
+  'calc-ads-ahorro':{
+    tag:'Ads Automation · Ahorro',
+    title:'¿De dónde salen los USD 80K?',
+    body:`<div class="calc-step"><div class="calc-step-n">1</div><div class="calc-step-c"><div class="calc-label">Horas ahorradas</div><div class="calc-value">120h/mes × 12 meses = <span class="num">1,440 horas/año</span></div></div></div>
+    <div class="calc-step"><div class="calc-step-n">2</div><div class="calc-step-c"><div class="calc-label">Conversión a USD</div><div class="calc-value">1,440 h × USD 25/h = <span class="num">USD 36K directos</span></div></div></div>
+    <div class="calc-step"><div class="calc-step-n">3</div><div class="calc-step-c"><div class="calc-label">Ahorros indirectos</div><div class="calc-value">Reducción de errores en facturación Meta + auditoría que previene desvíos + mejor toma de decisiones por dashboards al día = <span class="num">USD 44K adicionales/año</span>.</div></div></div>
+    <div class="calc-final"><div class="cf-l">Ahorro anual total</div><div class="cf-v">USD 80K</div><div class="cf-d">Solo en MX. Replicable en otras ediciones con mínima adaptación.</div></div>
+    <div class="assumptions"><strong>Supuestos del cálculo</strong>Volumen de pauta digital actual de Forbes México. Ahorros indirectos basados en casos previos de facturación incorrecta detectados por el auditor.</div>`
+  },
+  'calc-pre-eficiencia':{
+    tag:'Checker Pre-Diseño · Estado',
+    title:'¿Por qué decimos que está 85% listo?',
+    body:`<div class="calc-step"><div class="calc-step-n">1</div><div class="calc-step-c"><div class="calc-label">Lo que ya funciona</div><div class="calc-value">Recibe docs en múltiples formatos, detecta errores con GPT-5 mini, genera Google Doc con resaltado y comentarios anclados.</div></div></div>
+    <div class="calc-step"><div class="calc-step-n">2</div><div class="calc-step-c"><div class="calc-label">Lo que falta</div><div class="calc-value">Permitir editar desde el HTML, exportar listo, mandar directo a Dir. Arte. <span class="num">~2-3 sprints</span> de trabajo.</div></div></div>
+    <div class="calc-step"><div class="calc-step-n">3</div><div class="calc-step-c"><div class="calc-label">Bloqueante real</div><div class="calc-value">Definir flujo de aprobación con editores. Decidir si el "Ray" final lo recibe en Docs o en HTML.</div></div></div>
+    <div class="calc-final"><div class="cf-l">Estado actual</div><div class="cf-v">85%</div><div class="cf-d">Casi listo. Falta cerrar el flujo final con editores y diseño.</div></div>
+    <div class="assumptions"><strong>Supuestos del cálculo</strong>Estimación basada en backlog técnico actual. Sin contar tiempo de validación con usuarios reales.</div>`
+  },
+  'calc-pre-ahorro':{
+    tag:'Checker Pre-Diseño · Ahorro',
+    title:'¿De dónde salen los USD 45K?',
+    body:`<div class="calc-step"><div class="calc-step-n">1</div><div class="calc-step-c"><div class="calc-label">Volumen estimado</div><div class="calc-value">Notas largas pre-diseño en toda la región: <span class="num">~120/mes</span>.</div></div></div>
+    <div class="calc-step"><div class="calc-step-n">2</div><div class="calc-step-c"><div class="calc-label">Horas ahorradas</div><div class="calc-value">120 notas × 1h ahorrada × 12 meses = <span class="num">1,440 horas/año</span></div></div></div>
+    <div class="calc-step"><div class="calc-step-n">3</div><div class="calc-step-c"><div class="calc-label">Conversión a USD</div><div class="calc-value">1,440 h × USD 25/h = <span class="num">USD 36K</span>. Sumamos menor re-trabajo en diseño: <span class="num">USD 45K</span>.</div></div></div>
+    <div class="calc-final"><div class="cf-l">Ahorro proyectado anual</div><div class="cf-v">USD 45K</div><div class="cf-d">Al liberarlo a producción regional. Conservador.</div></div>
+    <div class="assumptions"><strong>Supuestos del cálculo</strong>Volumen y % de adopción a validar tras liberación. Asume integración con flujo de Dirección de Arte.</div>`
+  },
+  'calc-arte-eficiencia':{
+    tag:'Pipeline → Dir. Arte · Inversión',
+    title:'¿Por qué decimos que es inversión baja?',
+    body:`<div class="calc-step"><div class="calc-step-n">1</div><div class="calc-step-c"><div class="calc-label">Infraestructura ya existente</div><div class="calc-value">Los generadores de contenido ya entregan output estructurado. Solo falta conectar la salida con plantillas de diseño.</div></div></div>
+    <div class="calc-step"><div class="calc-step-n">2</div><div class="calc-step-c"><div class="calc-label">Esfuerzo técnico</div><div class="calc-value"><span class="num">~3 semanas</span> de dev. No requiere licencias nuevas ni APIs pagas.</div></div></div>
+    <div class="calc-step"><div class="calc-step-n">3</div><div class="calc-step-c"><div class="calc-label">Reemplaza handoff por mail</div><div class="calc-value">Hoy el contenido se manda por mail a Dir. Arte. Eso genera pérdida de versiones, fricción y horas perdidas en re-leer todo.</div></div></div>
+    <div class="calc-final"><div class="cf-l">Costo estimado</div><div class="cf-v">Baja</div><div class="cf-d">Sobre infra existente. ROI esperado en menos de 6 meses.</div></div>
+    <div class="assumptions"><strong>Supuestos del cálculo</strong>Requiere acuerdo con Dir. Arte sobre plantillas base. No requiere nuevas licencias.</div>`
+  },
+  'calc-arte-ahorro':{
+    tag:'Pipeline → Dir. Arte · Ahorro',
+    title:'¿De dónde salen los USD 60K?',
+    body:`<div class="calc-step"><div class="calc-step-n">1</div><div class="calc-step-c"><div class="calc-label">Horas perdidas en handoff</div><div class="calc-value">Hoy cada nota que va a diseño implica mails, versiones colgadas, dudas, re-lectura. Estimado: <span class="num">~45 min por pieza</span>.</div></div></div>
+    <div class="calc-step"><div class="calc-step-n">2</div><div class="calc-step-c"><div class="calc-label">Volumen regional</div><div class="calc-value">~200 piezas pre-diseño/mes en toda la región × 0.75h × 12 meses = <span class="num">1,800 h/año</span></div></div></div>
+    <div class="calc-step"><div class="calc-step-n">3</div><div class="calc-step-c"><div class="calc-label">Conversión a USD</div><div class="calc-value">1,800 h × USD 25/h = <span class="num">USD 45K</span>. Sumamos menor fricción y menos rondas de revisión: <span class="num">USD 60K</span>.</div></div></div>
+    <div class="calc-final"><div class="cf-l">Ahorro anual regional</div><div class="cf-v">USD 60K</div><div class="cf-d">Al eliminar el handoff por mail y conectar directamente con Dir. Arte.</div></div>
+    <div class="assumptions"><strong>Supuestos del cálculo</strong>Tiempo de handoff estimado en 45 min por pieza. Volumen regional aproximado. Validar con Dirección de Arte.</div>`
+  },
+  'calc-sm-eficiencia':{
+    tag:'Supermetrics · Inversión',
+    title:'¿Por qué USD 18K/año?',
+    body:`<div class="calc-step"><div class="calc-step-n">1</div><div class="calc-step-c"><div class="calc-label">Licencia Supermetrics</div><div class="calc-value">Plan empresarial con conexión a múltiples plataformas (Meta, Google Analytics, LinkedIn, X, YouTube). Precio promedio: <span class="num">~USD 1,500/mes</span>.</div></div></div>
+    <div class="calc-step"><div class="calc-step-n">2</div><div class="calc-step-c"><div class="calc-label">Total anual</div><div class="calc-value">USD 1,500 × 12 = <span class="num">USD 18K/año</span></div></div></div>
+    <div class="calc-step"><div class="calc-step-n">3</div><div class="calc-step-c"><div class="calc-label">Setup MCP</div><div class="calc-value">Sin costo adicional. Se integra con la infraestructura actual.</div></div></div>
+    <div class="calc-final"><div class="cf-l">Inversión anual</div><div class="cf-v">USD 18K</div><div class="cf-d">Comparado con un upside estimado de USD 110K = ROI ~6x.</div></div>
+    <div class="assumptions"><strong>Supuestos del cálculo</strong>Precio referencial de Supermetrics. Hay que cotizar el plan específico para Forbes Región.</div>`
+  },
+  'calc-sm-ahorro':{
+    tag:'Supermetrics · Ahorro + upside',
+    title:'¿De dónde salen los USD 110K?',
+    body:`<div class="calc-step"><div class="calc-step-n">1</div><div class="calc-step-c"><div class="calc-label">Horas ahorradas en reportes</div><div class="calc-value">Hoy los equipos comerciales y editoriales pasan ~80h/mes regional armando reportes de audiencia manualmente entre 5 plataformas. 80 × 12 × USD 25 = <span class="num">USD 24K</span></div></div></div>
+    <div class="calc-step"><div class="calc-step-n">2</div><div class="calc-step-c"><div class="calc-label">Revenue incremental comercial</div><div class="calc-value">Pitches comerciales con data en tiempo real cierran más rápido y a tickets más altos. Estimación conservadora: <span class="num">USD 60K/año</span> de revenue adicional.</div></div></div>
+    <div class="calc-step"><div class="calc-step-n">3</div><div class="calc-step-c"><div class="calc-label">Decisiones editoriales mejor informadas</div><div class="calc-value">Mejor planificación de contenido = mayor performance orgánico. Estimado conservador: <span class="num">USD 26K equivalente</span> en tráfico y engagement.</div></div></div>
+    <div class="calc-final"><div class="cf-l">Ahorro + upside anual</div><div class="cf-v">USD 110K</div><div class="cf-d">Combinación de eficiencia operativa y revenue incremental.</div></div>
+    <div class="assumptions"><strong>Supuestos del cálculo</strong>El revenue incremental es el componente más sensible. Estimación conservadora. Validar con equipo comercial regional.</div>`
+  },
+  'calc-contrib-eficiencia':{
+    tag:'Contributors · Complejidad',
+    title:'¿Por qué decimos que la complejidad es alta?',
+    body:`<div class="calc-step"><div class="calc-step-n">1</div><div class="calc-step-c"><div class="calc-label">Complejidad técnica</div><div class="calc-value">Cada edición regional usa CMSs distintos, con campos, taxonomías y permisos diferentes. Integrar todos requiere connectors específicos.</div></div></div>
+    <div class="calc-step"><div class="calc-step-n">2</div><div class="calc-step-c"><div class="calc-label">Complejidad política</div><div class="calc-value">Cada editor jefe tiene su criterio sobre qué se publica. Hay que alinear políticas editoriales sin imponer.</div></div></div>
+    <div class="calc-step"><div class="calc-step-n">3</div><div class="calc-step-c"><div class="calc-label">Recursos requeridos</div><div class="calc-value">Squad dedicado de 2-3 personas durante 4-6 meses. No es algo que se haga "en los huecos".</div></div></div>
+    <div class="calc-final"><div class="cf-l">Complejidad</div><div class="cf-v">Alta</div><div class="cf-d">Pero es el proyecto con mayor upside estratégico. Vale la inversión.</div></div>
+    <div class="assumptions"><strong>Supuestos del cálculo</strong>Asume que las 6 ediciones aceptan integrarse. Si solo lo hacen 2-3, el ROI baja proporcionalmente.</div>`
+  },
+  'calc-contrib-ahorro':{
+    tag:'Contributors · Upside',
+    title:'¿De dónde salen los USD 280K?',
+    body:`<div class="calc-step"><div class="calc-step-n">1</div><div class="calc-step-c"><div class="calc-label">Duplicación de esfuerzo actual</div><div class="calc-value">Cada edición regional sube los mismos contributors en su propio CMS, con su propia edición. Es trabajo duplicado 6 veces.</div></div></div>
+    <div class="calc-step"><div class="calc-step-n">2</div><div class="calc-step-c"><div class="calc-label">Horas liberadas regional</div><div class="calc-value">~6 países × 40h/mes en gestión de contributors × 12 = <span class="num">2,880 h/año</span> = USD 72K en horas directas.</div></div></div>
+    <div class="calc-step"><div class="calc-step-n">3</div><div class="calc-step-c"><div class="calc-label">Upside editorial y revenue</div><div class="calc-value">Multiplicación de output sin multiplicar costo + mayor atracción de contributors top + mayor tráfico = <span class="num">USD 208K equivalente</span>.</div></div></div>
+    <div class="calc-final"><div class="cf-l">Upside anual</div><div class="cf-v">USD 280K</div><div class="cf-d">El proyecto con mayor potencial del portafolio. También el más complejo.</div></div>
+    <div class="assumptions"><strong>Supuestos del cálculo</strong>Volúmenes estimados sobre operación regional. Upside editorial es el componente más sensible. Validar con cada editor jefe.</div>`
+  },
+  'calc-micro-eficiencia':{
+    tag:'Micrositios IA · Eficiencia',
+    title:'¿De dónde sale el −80% de tiempo?',
+    body:`<div class="calc-step"><div class="calc-step-n">1</div><div class="calc-step-c"><div class="calc-label">Tiempo manual hoy</div><div class="calc-value">Un micrositio de cliente Brand Voice toma <span class="num">~5 días</span> entre diseño, dev, ajustes y QA.</div></div></div>
+    <div class="calc-step"><div class="calc-step-n">2</div><div class="calc-step-c"><div class="calc-label">Tiempo con IA</div><div class="calc-value">Generación inicial automática + ajuste humano: <span class="num">~1 día</span>.</div></div></div>
+    <div class="calc-step"><div class="calc-step-n">3</div><div class="calc-step-c"><div class="calc-label">Cálculo</div><div class="calc-value">(5 − 1) / 5 = <span class="num">80%</span> de ahorro de tiempo por micrositio.</div></div></div>
+    <div class="calc-final"><div class="cf-l">Reducción de tiempo</div><div class="cf-v">−80%</div><div class="cf-d">Habilita ofrecer micrositios como producto comercial estándar, no como excepción.</div></div>
+    <div class="assumptions"><strong>Supuestos del cálculo</strong>Proyección sobre benchmarks de generación de sitios con IA. Validar con primer MVP.</div>`
+  },
+  'calc-micro-ahorro':{
+    tag:'Micrositios IA · Upside',
+    title:'¿De dónde salen los USD 65K?',
+    body:`<div class="calc-step"><div class="calc-step-n">1</div><div class="calc-step-c"><div class="calc-label">Horas ahorradas</div><div class="calc-value">~30 micrositios al año regional × 32h ahorradas (4 días) × USD 25/h = <span class="num">USD 24K directos</span>.</div></div></div>
+    <div class="calc-step"><div class="calc-step-n">2</div><div class="calc-step-c"><div class="calc-label">Revenue incremental</div><div class="calc-value">Al poder ofrecer micrositios como producto estándar, se cierran más ventas. Estimación: <span class="num">USD 41K extra/año</span>.</div></div></div>
+    <div class="calc-step"><div class="calc-step-n">3</div><div class="calc-step-c"><div class="calc-label">Total</div><div class="calc-value">USD 24K + USD 41K = <span class="num">USD 65K/año</span></div></div></div>
+    <div class="calc-final"><div class="cf-l">Upside anual</div><div class="cf-v">USD 65K</div><div class="cf-d">Combinación de eficiencia operativa y nuevo producto comercial.</div></div>
+    <div class="assumptions"><strong>Supuestos del cálculo</strong>Volumen estimado de micrositios regional. Revenue incremental sujeto a validación con equipo comercial.</div>`
+  }
+};
+
+function openModal(key){
+  const c=calcs[key];if(!c)return;
+  document.getElementById('modal-tag').textContent=c.tag;
+  document.getElementById('modal-t').textContent=c.title;
+  document.getElementById('modal-b').innerHTML=c.body;
+  document.getElementById('modal').classList.add('on');
+  document.body.style.overflow='hidden';
+}
+function closeModal(){
+  document.getElementById('modal').classList.remove('on');
+  document.body.style.overflow='';
+}
+document.addEventListener('keydown',(e)=>{if(e.key==='Escape')closeModal()});
+
+// INICIALIZACIÓN: mover cards a sus acordeones al cargar
+distributeCards();
+</script>
+
+</body>
+</html>
